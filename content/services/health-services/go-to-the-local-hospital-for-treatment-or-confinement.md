@@ -1,12 +1,12 @@
-# Go to the Local Hospital for Treatment or Confinement — Lapu-Lapu City
+# Go to the Local Hospital for Treatment or Confinement — Municipality of Camaligan
 
-This guide covers **where to go**, **what to bring**, and **how admission works** at local hospitals in Lapu-Lapu City, including the city-run facility and nearby private hospitals.
+This guide covers **where to go**, **what to bring**, and **how admission works** at local hospitals in Municipality of Camaligan, including the city-run facility and nearby private hospitals.
 
 ---
 
 ## A) Government Hospital (City-Run)
 
-### Sta. Rosa Community Hospital (Lapu-Lapu City)
+### Sta. Rosa Community Hospital (Municipality of Camaligan)
 
 **Services & Hours**
 
@@ -15,11 +15,12 @@ This guide covers **where to go**, **what to bring**, and **how admission works*
 - **Out-Patient:** Mon–Fri, 8:00 AM–5:00 PM (except holidays)
 
 **Emergency (Medical cases) – Quick Steps**
-| Step | What you do | Hospital does | Typical time |
-|---|---|---|---|
-| 1 | Seek care at ER | Triage, vitals, initial MD orders | ~10–25 min |
-| 2 | Sign consent (treatment/admission if needed) | Prepare meds/tests; set for transfer to ward if admitted | ~20–25 min |
-| 3 | Transfer to ward (if for confinement) | ER endorses to Ward Nurse on duty | ~10 min |
+
+| Step | What you do                                  | Hospital does                                            | Typical time |
+| ---- | -------------------------------------------- | -------------------------------------------------------- | ------------ |
+| 1    | Seek care at ER                              | Triage, vitals, initial MD orders                        | ~10–25 min   |
+| 2    | Sign consent (treatment/admission if needed) | Prepare meds/tests; set for transfer to ward if admitted | ~20–25 min   |
+| 3    | Transfer to ward (if for confinement)        | ER endorses to Ward Nurse on duty                        | ~10 min      |
 
 **Requirements (bring if available):** Registration data sheet (onsite), **PhilHealth ID/MDR (optional)**, doctor’s referral/admitting orders (if coming from clinic).
 
@@ -34,10 +35,10 @@ This guide covers **where to go**, **what to bring**, and **how admission works*
 
 ## B) Private Hospitals Nearby
 
-| Hospital                                     | Where                 | Beds/Notes                            | Admissions basics                                                                                                                     |
-| -------------------------------------------- | --------------------- | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| **Mactan Doctors’ Hospital (CebuDoc Group)** | Basak, Lapu-Lapu City | **151-bed tertiary** private hospital | Bring valid ID; company/HMO authorization if applicable; PhilHealth forms; fill out admission forms and submit to Admissions/Billing. |
-| **ARC Hospitals**                            | Lapu-Lapu City        | **~100-bed** private hospital         | Standard private-hospital admission flow; coordinate with Admissions/HMO/PhilHealth desk.                                             |
+| Hospital                                     | Where                            | Beds/Notes                            | Admissions basics                                                                                                                     |
+| -------------------------------------------- | -------------------------------- | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| **Mactan Doctors’ Hospital (CebuDoc Group)** | Basak, Municipality of Camaligan | **151-bed tertiary** private hospital | Bring valid ID; company/HMO authorization if applicable; PhilHealth forms; fill out admission forms and submit to Admissions/Billing. |
+| **ARC Hospitals**                            | Municipality of Camaligan        | **~100-bed** private hospital         | Standard private-hospital admission flow; coordinate with Admissions/HMO/PhilHealth desk.                                             |
 
 > Private hospitals typically require **initial deposits** (varies by case/room) unless fully covered by HMO/PhilHealth arrangements. Confirm at the **Billing/Admissions** desk.
 
@@ -78,17 +79,17 @@ This guide covers **where to go**, **what to bring**, and **how admission works*
 
 ## F) Useful Contacts
 
-- **Lapu-Lapu City Hospital / District Hospital (Gov’t)**
-  - A. Tumulak St., Gun-ob, Lapu-Lapu City
+- **Municipality of Camaligan Hospital / District Hospital (Gov’t)**
+  - A. Tumulak St., Gun-ob, Municipality of Camaligan
   - **Tel:** (032) 340-0249 / 340-0248
   - **Email:** lapulapucityhospital@yahoo.com
 
 - **Mactan Doctors’ Hospital (Private, CebuDoc Group)**
-  - Basak, Lapu-Lapu City
+  - Basak, Municipality of Camaligan
   - **Trunkline:** +63 (32) 239-7002 to 7016
 
 - **ARC Hospitals (Private)**
-  - Lapu-Lapu City (100-bed facility)
+  - Municipality of Camaligan (100-bed facility)
 
 ---
 
