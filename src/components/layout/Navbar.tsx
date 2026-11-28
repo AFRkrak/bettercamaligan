@@ -14,6 +14,7 @@ import { useTranslation } from 'react-i18next';
 import { LANGUAGES } from '../../i18n/languages';
 import { isMeilisearchEnabled } from '../../lib/meilisearch';
 import Container from '../ui/Container';
+import { SITE_NAME } from '../../lib/site';
 
 const utilityLinks = [
   { label: 'Join Us', href: 'https://bettergov.ph/join-us' },
@@ -133,7 +134,7 @@ const Navbar: React.FC = () => {
               aria-hidden
             />
             <span className="font-display text-xl font-bold leading-tight tracking-[-0.01em] text-ed-ink max-md:text-lg">
-              {import.meta.env.VITE_GOVERNMENT_NAME}
+              {SITE_NAME}
             </span>
           </Link>
           <p className="eyebrow hidden max-w-[300px] border-l border-ed-rule pl-6 text-[10px] leading-tight tracking-[0.16em] text-ed-ink-3 xl:block">

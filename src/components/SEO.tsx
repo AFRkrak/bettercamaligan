@@ -1,4 +1,5 @@
 import { Helmet } from 'react-helmet-async';
+import { GOVERNMENT_NAME, SITE_NAME } from '../lib/site';
 
 interface SEOProps {
   title?: string;
@@ -17,12 +18,12 @@ export default function SEO({
   image,
   url,
   type = 'website',
-  siteName = import.meta.env.VITE_GOVERNMENT_NAME || 'Local Government Website',
+  siteName = SITE_NAME,
 }: SEOProps) {
-  const defaultTitle = `${siteName} - Official Government Website`;
+  const defaultTitle = `${siteName} | Community portal for ${GOVERNMENT_NAME}`;
   const defaultDescription =
     import.meta.env.VITE_SITE_DESCRIPTION ||
-    `Official website of ${siteName}. Access government services, information, and resources.`;
+    `A community-run portal for ${GOVERNMENT_NAME}, Camarines Sur. Find local government services, information, and resources.`;
   const defaultKeywords =
     import.meta.env.VITE_SITE_KEYWORDS ||
     'government, local government, services, public services, civic services';
