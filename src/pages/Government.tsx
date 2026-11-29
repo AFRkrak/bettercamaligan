@@ -7,6 +7,7 @@ import {
 import GovernmentActivitySection from '../components/home/GovernmentActivitySection';
 import CategoryPage from '../components/sections/CategoryPage';
 import SEO from '../components/SEO';
+import { GOVERNMENT_NAME } from '../lib/site';
 import { useState, useEffect } from 'react';
 
 const Government: React.FC = () => {
@@ -37,12 +38,12 @@ const Government: React.FC = () => {
       <>
         <SEO
           title="Services"
-          description={`All services provided by the ${import.meta.env.VITE_GOVERNMENT_NAME} government. Find what you need for citizenship, business, education, and more.`}
+          description={`All services provided by the ${GOVERNMENT_NAME} local government. Find what you need for citizenship, business, education, and more.`}
           keywords="government services, public services, local government, civic services"
         />
         <GovernmentActivitySection
           title={`All local government services`}
-          description={`All services provided by the ${import.meta.env.VITE_GOVERNMENT_NAME} government. Find what you need for citizenship, business, education, and more.`}
+          description={`All services provided by the ${GOVERNMENT_NAME} local government. Find what you need for citizenship, business, education, and more.`}
         />
       </>
     );

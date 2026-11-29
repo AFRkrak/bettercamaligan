@@ -90,7 +90,7 @@ const Footer: React.FC = () => {
           <p className="text-white/60">{t('footer.copyright')}</p>
           <div className="flex flex-wrap gap-x-6 gap-y-2">
             <Link
-              to="https://github.com/bettergovph/bettergov"
+              to="https://github.com/AFRkrak/bettercamaligan"
               className={linkClass}
             >
               Contribute on GitHub

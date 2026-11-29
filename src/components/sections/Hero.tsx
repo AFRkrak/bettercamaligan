@@ -1,5 +1,6 @@
 import { useTranslation } from 'react-i18next';
 import Container from '../ui/Container';
+import { GOVERNMENT_NAME } from '../../lib/site';
 
 const env = import.meta.env;
 const eyebrow =
@@ -16,7 +17,7 @@ export default function Hero() {
         <div className="max-w-[850px] animate-fade-in">
           <p className="eyebrow text-white/75">{eyebrow}</p>
           <h1 className="mt-6 font-display text-[clamp(36px,6vw,72px)] font-bold leading-[1.02] tracking-[-0.02em] text-white">
-            {import.meta.env.VITE_GOVERNMENT_NAME}
+            {GOVERNMENT_NAME}
           </h1>
           <p className="mt-5 max-w-[720px] text-lg leading-relaxed text-white/85 max-md:text-base">
             {t('hero.subtitle')}

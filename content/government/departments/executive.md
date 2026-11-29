@@ -8,9 +8,9 @@ Find out about your Mayor and Vice Mayor, including upcoming events, the Mayor's
 
 The **Mayor** is the chief executive official of the **Local Government Unit of {GOVERNMENT_NAME}**. The Mayor is elected by residents during the **Philippine National and Local Elections**, which are held every three years.
 
-The Mayor serves as the head of the local government and is responsible for implementing programs, policies, and development initiatives approved by the **Sangguniang Panlungsod / Sangguniang Bayan (City or Municipal Council)**.
+The Mayor serves as the head of the local government and is responsible for implementing programs, policies, and development initiatives approved by the **Sangguniang Bayan (Municipal Council)**.
 
-The Mayor’s duties include representing the LGU during official functions, leading local development programs, overseeing city or municipal services, and ensuring that public services are effectively delivered to residents.
+The Mayor’s duties include representing the LGU during official functions, leading local development programs, overseeing municipal services, and ensuring that public services are effectively delivered to residents.
 
 The **current Mayor is {MAYOR}.**
 
@@ -63,7 +63,7 @@ You can read more about these initiatives on the **Mayor's Community Programs pa
 
 **{VICE_MAYOR}** currently serves as the **Vice Mayor of {GOVERNMENT_NAME}**.
 
-The Vice Mayor presides over the **Sangguniang Panlungsod / Sangguniang Bayan**, ensuring legislative sessions run properly and that ordinances and resolutions support the development goals of the local government.
+The Vice Mayor presides over the **Sangguniang Bayan**, ensuring legislative sessions run properly and that ordinances and resolutions support the development goals of the local government.
 
 Vice Mayor **{VICE_MAYOR}** was elected during the **{YEAR_ELECTED} National and Local Elections**.
 
