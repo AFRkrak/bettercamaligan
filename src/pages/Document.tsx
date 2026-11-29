@@ -6,7 +6,7 @@ import Notice from '../components/ui/Notice';
 import PageList from '../components/sections/PageList';
 import { useParams } from 'react-router';
 import { useEffect, useMemo, useState } from 'react';
-import ReactMarkdown from 'react-markdown';
+import ReactMarkdown, { defaultUrlTransform } from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import {
   loadMarkdownContent,
@@ -43,6 +43,10 @@ interface DocumentProps {
   theme?: string;
   categoryType?: 'service' | 'government';
 }
+
+// Allow tap-to-call links (tel:) on top of react-markdown's safe defaults.
+const urlTransform = (url: string) =>
+  /^tel:\+?[\d\s-]+$/i.test(url) ? url : defaultUrlTransform(url);
 
 export default function Document({
   theme: initialTheme = 'default',
@@ -216,6 +220,7 @@ export default function Document({
               <div className="mt-5 max-w-[720px] text-lg leading-relaxed text-ed-ink-2 max-md:text-base">
                 <ReactMarkdown
                   remarkPlugins={[remarkGfm]}
+                  urlTransform={urlTransform}
                   components={{
                     ...markdownComponents,
                     p: ({ children }) => <p>{children}</p>,
@@ -241,6 +246,7 @@ export default function Document({
           <article className="markdown-content min-w-0 max-w-[820px] [&>h2:first-child]:mt-0">
             <ReactMarkdown
               remarkPlugins={[remarkGfm]}
+              urlTransform={urlTransform}
               components={markdownComponents}
             >
               {markdownContent.body}

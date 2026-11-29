@@ -20,7 +20,10 @@ const utilityLinks = [
   { label: 'Join Us', href: 'https://bettergov.ph/join-us' },
   { label: 'About BetterGov', href: 'https://bettergov.ph/about' },
   { label: 'Official Gov.ph', href: 'https://www.gov.ph' },
-  { label: 'Hotlines', href: 'https://bettergov.ph/philippines/hotlines' },
+  {
+    label: 'Hotlines',
+    href: '/services/disaster-preparedness/emergency-hotlines',
+  },
 ];
 
 const navLinkClass =
