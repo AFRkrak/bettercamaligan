@@ -121,6 +121,7 @@ Community-run portal for the **Municipality of Camaligan, Camarines Sur** (Bicol
 - `Document.tsx` allows `tel:` links on top of react-markdown's default URL filter.
 - "Dagos po!" (Bikol for "Welcome!") greets visitors on the home page, with a "Since 1795" badge. Say "founded 1795", never "municipality since 1795".
 - Look: navy masthead with gold accents and a Kaushan Script tagline font (Google Fonts, taglines only).
+- The home page is the "Dagos po!" greeting, then the map (`ExploreSection`, shared with `/explore`), then Services and Government.
 - `/explore` is an interactive Leaflet map (satellite by default, Esri road and place labels on top, floating details card, search) (lazy-loaded, so Leaflet stays out of the main bundle). Census numbers for it and the home page facts bar live in `src/data/barangays.ts`; keep them in sync with `barangays.md`. Base maps: OpenStreetMap tiles and Esri World Imagery with Esri road names, credited on the map. Esri's place-name layer is left out on purpose: it puts barangay names in the wrong places.
 - Motion: `Reveal` (fade in on scroll), `CountUp`, `.press` (tap feedback) and page fade-ins. All of it turns off when the visitor's device asks for reduced motion.
 - Don't use the official municipal seal or photos from camaligan.gov.ph without written permission from the LGU: the site is community-run, and the photos may belong to others.

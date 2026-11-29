@@ -1,31 +1,9 @@
 import { Link } from 'react-router';
-import { ArrowRight, Map, Users, Home, Ruler, LandPlot } from 'lucide-react';
+import { ArrowDown, Phone } from 'lucide-react';
 import Container from '../ui/Container';
-import CountUp from '../ui/CountUp';
 import { GOVERNMENT_NAME } from '../../lib/site';
-import { MUNICIPALITY } from '../../data/barangays';
 
-const facts = [
-  { icon: LandPlot, value: MUNICIPALITY.barangays, label: 'Barangays' },
-  {
-    icon: Users,
-    value: MUNICIPALITY.population2024,
-    label: 'People (2024 census)',
-  },
-  {
-    icon: Home,
-    value: MUNICIPALITY.households2024,
-    label: 'Households (2024)',
-  },
-  {
-    icon: Ruler,
-    value: MUNICIPALITY.landAreaKm2,
-    decimals: 2,
-    label: 'km² land area',
-  },
-];
-
-// Band Navy masthead with a gold accent and a live facts bar.
+// Band Navy greeting above the home page map.
 export default function Hero() {
   return (
     <section className="relative overflow-hidden bg-ed-navy-ink text-white">
@@ -53,7 +31,7 @@ export default function Hero() {
         />
       </svg>
 
-      <Container className="relative py-16 md:py-24">
+      <Container className="relative pb-16 pt-12 md:pb-20 md:pt-16">
         <div className="max-w-[880px]">
           <div className="flex animate-slide-in flex-wrap items-center gap-3">
             <p className="eyebrow text-white/70">
@@ -84,51 +62,25 @@ export default function Hero() {
             {GOVERNMENT_NAME}, checked against official sources.
           </p>
           <div className="mt-8 flex animate-slide-in flex-wrap gap-3 [animation-delay:320ms] [animation-fill-mode:both]">
-            <Link
-              to="/explore"
+            <a
+              href="#services"
               className="press group inline-flex items-center gap-2 rounded-full bg-hero-gold px-6 py-3 font-display font-semibold text-ed-navy-ink no-underline shadow-lg shadow-black/20 transition hover:-translate-y-0.5 hover:brightness-105"
             >
-              <Map className="h-5 w-5" aria-hidden />
-              Explore the map
-              <ArrowRight
-                className="h-4 w-4 transition-transform group-hover:translate-x-1"
+              Find a service
+              <ArrowDown
+                className="h-4 w-4 transition-transform group-hover:translate-y-0.5"
                 aria-hidden
               />
-            </Link>
+            </a>
             <Link
-              to="/services"
+              to="/services/disaster-preparedness/emergency-hotlines"
               className="press inline-flex items-center gap-2 rounded-full border border-white/40 px-6 py-3 font-display font-semibold text-white no-underline transition hover:-translate-y-0.5 hover:border-white hover:bg-white/10"
             >
-              Find a service
+              <Phone className="h-4 w-4" aria-hidden />
+              Emergency hotlines
             </Link>
           </div>
         </div>
-
-        {/* Facts bar */}
-        <dl className="mt-12 grid grid-cols-2 gap-px overflow-hidden rounded-2xl bg-white/15 shadow-xl shadow-black/20 md:grid-cols-4">
-          {facts.map(({ icon: Icon, value, decimals, label }, i) => (
-            <div
-              key={label}
-              className="animate-slide-in bg-ed-paper p-5 text-ed-ink [animation-fill-mode:both] md:p-6"
-              style={{ animationDelay: `${400 + i * 80}ms` }}
-            >
-              <Icon className="h-6 w-6 text-ed-navy" aria-hidden />
-              <dd className="mt-3 font-display text-[clamp(24px,3vw,34px)] font-bold leading-none tracking-[-0.01em]">
-                <CountUp value={value} decimals={decimals} />
-              </dd>
-              <dt className="mt-1.5 text-sm text-ed-ink-2">{label}</dt>
-            </div>
-          ))}
-        </dl>
-        <p className="mt-3 text-xs text-white/60">
-          Sources: PSA 2024 Census of Population; land area from PhilAtlas.{' '}
-          <Link
-            to="/government/about-camaligan/municipal-profile"
-            className="text-white/80 underline hover:text-white"
-          >
-            See the municipal profile
-          </Link>
-        </p>
       </Container>
     </section>
   );
