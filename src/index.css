@@ -37,6 +37,9 @@
   --color-ed-red: #c8102e;
   --color-ed-red-ink: #8c0a20;
 
+  /* Hero gold: tagline and the main call to action on the navy band */
+  --color-hero-gold: #f5c542;
+
   /* Rare editorial accents — never interactive */
   --color-ed-sage: #4a6b5a;
   --color-ed-gold: #b8893a;
@@ -48,6 +51,18 @@
 
   --animate-fade-in: fadeIn 0.5s ease-in-out;
   --animate-slide-in: slideIn 0.5s ease-out;
+  --animate-page-in: pageIn 0.35s ease-out;
+
+  @keyframes pageIn {
+    0% {
+      transform: translateY(8px);
+      opacity: 0;
+    }
+    100% {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
 
   @keyframes fadeIn {
     0% {
@@ -138,4 +153,75 @@
 
 .sticky-table tbody tr:hover td:first-child {
   background-color: var(--color-ed-paper-2);
+}
+
+/* ---- Motion ---------------------------------------------------------- */
+
+/* Press feedback: buttons and cards dip slightly when tapped */
+.press {
+  transition-property:
+    transform, box-shadow, border-color, background-color, color, filter;
+  transition-duration: 180ms;
+}
+.press:active {
+  transform: scale(0.97) !important;
+}
+
+/* Scroll reveal (see Reveal.tsx) */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 0.6s ease-out,
+    transform 0.6s ease-out;
+}
+.reveal-in {
+  opacity: 1;
+  transform: none;
+}
+
+/* Slow drifting waves in the home page hero */
+.hero-wave {
+  animation: heroWave 18s linear infinite;
+}
+.hero-wave-slow {
+  animation-duration: 28s;
+  animation-direction: reverse;
+}
+@keyframes heroWave {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Respect people who turn animations off on their device */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Barangay name shown when hovering the map */
+.leaflet-tooltip.bgy-label {
+  border: 0;
+  border-radius: 9999px;
+  background: var(--color-ed-navy-ink);
+  color: #fff;
+  font-weight: 600;
+  padding: 3px 10px;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.25);
+}
+.leaflet-tooltip.bgy-label::before {
+  display: none;
 }

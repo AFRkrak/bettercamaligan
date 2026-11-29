@@ -103,20 +103,24 @@ Community-run portal for the **Municipality of Camaligan, Camarines Sur** (Bicol
 
 ### Verified sources
 
-| Topic                       | Source                                                                                                                                                                                                |
-| --------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Officials 2025–2028         | DILG Region V Masterlist of Local Officials 2025–2028 (region5.dilg.gov.ph)                                                                                                                           |
-| Officials 2022–2025         | DILG Region V List of Local Officials 2022–2025                                                                                                                                                       |
-| Hotlines, email, Facebook   | camaligan.gov.ph/contact-us (blocks automated fetching; the owner supplied a screenshot on 2026-11-29)                                                                                                |
-| Services, fees and steps    | LGU Camaligan Citizen's Charter **2019** (1st edition), camaligan.gov.ph/citizen-charter. PDF page = charter page + 1. Pages must say fees may have changed since 2019.                               |
-| Population 2024 census      | PSA, 2024 Census of Population, Region V Statistical Table (psa.gov.ph/statistics/population-and-housing/stat-tables), Tables 1–2 Camarines Sur: 25,218 people, 5,895 households, as of July 1, 2024. |
-| Barangays, area, population | PhilAtlas (philatlas.com/luzon/r05/camarines-sur/camaligan.html): 13 barangays, 4.68 km², 25,036 people (2020 census), ZIP 4401.                                                                      |
+| Topic                       | Source                                                                                                                                                                                                                                              |
+| --------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Officials 2025–2028         | DILG Region V Masterlist of Local Officials 2025–2028 (region5.dilg.gov.ph)                                                                                                                                                                         |
+| Officials 2022–2025         | DILG Region V List of Local Officials 2022–2025                                                                                                                                                                                                     |
+| Hotlines, email, Facebook   | camaligan.gov.ph/contact-us (blocks automated fetching; the owner supplied a screenshot on 2026-11-29)                                                                                                                                              |
+| Services, fees and steps    | LGU Camaligan Citizen's Charter **2019** (1st edition), camaligan.gov.ph/citizen-charter. PDF page = charter page + 1. Pages must say fees may have changed since 2019.                                                                             |
+| Population 2024 census      | PSA, 2024 Census of Population, Region V Statistical Table (psa.gov.ph/statistics/population-and-housing/stat-tables), Tables 1–2 Camarines Sur: 25,218 people, 5,895 households, as of July 1, 2024.                                               |
+| Barangay boundaries (map)   | NAMRIA and PSA via OCHA COD-AB (CC BY-IGO, credit required), from faeldon/philippines-json-maps (MIT), PSGC 2026-3Q, hires. In `src/data/camaligan-barangays.json`. Approximate, not a survey; shapes total about 6 km², not the official 4.68 km². |
+| Barangays, area, population | PhilAtlas (philatlas.com/luzon/r05/camarines-sur/camaligan.html): 13 barangays, 4.68 km², 25,036 people (2020 census), ZIP 4401.                                                                                                                    |
 
 ### History to know
 
 - The starter template's service pages described **Lapu-Lapu City, Cebu** (old Mayor names, barangays, colleges, AI citation markers). They were deleted in PR #4. `STARTER-KIT-SUMMARY.md` and `scripts/setup-starter-kit.js` still mention Lapu-Lapu or Cebu on purpose, as history and as a generic example.
 - Unverified service links are **commented out** in each `content/services/*/index.yaml`. Uncomment one only after writing its `.md` page from an official source. Sections with no pages show a "being prepared" notice (`CategoryPage.tsx`).
 - `Document.tsx` allows `tel:` links on top of react-markdown's default URL filter.
+- `/explore` is an interactive Leaflet map (lazy-loaded, so Leaflet stays out of the main bundle). Census numbers for it and the home page facts bar live in `src/data/barangays.ts`; keep them in sync with `barangays.md`. Base maps: OpenStreetMap tiles and Esri World Imagery, credited on the map.
+- Motion: `Reveal` (fade in on scroll), `CountUp`, `.press` (tap feedback) and page fade-ins. All of it turns off when the visitor's device asks for reduced motion.
+- Don't use the official municipal seal or photos from camaligan.gov.ph without written permission from the LGU: the site is community-run, and the photos may belong to others.
 
 ### Done
 
@@ -136,4 +140,5 @@ Community-run portal for the **Municipality of Camaligan, Camarines Sur** (Bicol
 2. Barangay officials (Punong Barangay, kagawad, SK chair) for the Barangays page, from an official source such as a DILG list.
 3. Ex officio Sangguniang Bayan members (Liga ng mga Barangay and SK Federation presidents), not yet published anywhere checked.
 4. Performance: the main JS bundle is about 1.27 MB (357 KB gzip); code-split it.
-5. Template leftovers to review: the News, Guides, Reports, Public Consultations and Transparency government categories, and the Department of Education/Health/Transportation entries in `src/data/government.yaml`.
+5. Map: add verified places (municipal hall, health centers, schools) as pins, each from an official source. Photos: use the owner's own photos, or LGU photos only with written permission.
+6. Template leftovers to review: the News, Guides, Reports, Public Consultations and Transparency government categories, and the Department of Education/Health/Transportation entries in `src/data/government.yaml`.

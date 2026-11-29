@@ -1,4 +1,5 @@
 import { cn } from '../../lib/utils';
+import Reveal from './Reveal';
 
 interface SectionHeaderProps {
   title: React.ReactNode;
@@ -20,7 +21,7 @@ export default function SectionHeader({
   className,
 }: SectionHeaderProps) {
   return (
-    <div className={cn('mb-10 max-md:mb-8', className)}>
+    <Reveal className={cn('mb-10 max-md:mb-8', className)}>
       {(index || label) && (
         <div className="flex items-baseline gap-4 border-b border-ed-ink pb-4">
           {index && (
@@ -43,6 +44,6 @@ export default function SectionHeader({
           {description}
         </p>
       )}
-    </div>
+    </Reveal>
   );
 }
