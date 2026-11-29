@@ -118,7 +118,8 @@ Community-run portal for the **Municipality of Camaligan, Camarines Sur** (Bicol
 - The starter template's service pages described **Lapu-Lapu City, Cebu** (old Mayor names, barangays, colleges, AI citation markers). They were deleted in PR #4. `STARTER-KIT-SUMMARY.md` and `scripts/setup-starter-kit.js` still mention Lapu-Lapu or Cebu on purpose, as history and as a generic example.
 - Unverified service links are **commented out** in each `content/services/*/index.yaml`. Uncomment one only after writing its `.md` page from an official source. Sections with no pages show a "being prepared" notice (`CategoryPage.tsx`).
 - `Document.tsx` allows `tel:` links on top of react-markdown's default URL filter.
-- `/explore` is an interactive Leaflet map (lazy-loaded, so Leaflet stays out of the main bundle). Census numbers for it and the home page facts bar live in `src/data/barangays.ts`; keep them in sync with `barangays.md`. Base maps: OpenStreetMap tiles and Esri World Imagery, credited on the map.
+- Look: navy masthead with gold accents and a Kaushan Script tagline font (Google Fonts, taglines only).
+- `/explore` is an interactive Leaflet map (satellite by default, Esri road and place labels on top, floating details card, search) (lazy-loaded, so Leaflet stays out of the main bundle). Census numbers for it and the home page facts bar live in `src/data/barangays.ts`; keep them in sync with `barangays.md`. Base maps: OpenStreetMap tiles and Esri World Imagery, credited on the map.
 - Motion: `Reveal` (fade in on scroll), `CountUp`, `.press` (tap feedback) and page fade-ins. All of it turns off when the visitor's device asks for reduced motion.
 - Don't use the official municipal seal or photos from camaligan.gov.ph without written permission from the LGU: the site is community-run, and the photos may belong to others.
 

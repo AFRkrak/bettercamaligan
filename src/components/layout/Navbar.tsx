@@ -9,7 +9,7 @@ import {
 } from 'lucide-react';
 import { mainNavigation } from '../../data/navigation';
 import type { LanguageType } from '../../types/index';
-import { Link } from 'react-router';
+import { Link, useLocation } from 'react-router';
 import { useTranslation } from 'react-i18next';
 import { LANGUAGES } from '../../i18n/languages';
 import { isMeilisearchEnabled } from '../../lib/meilisearch';
@@ -27,7 +27,9 @@ const utilityLinks = [
 ];
 
 const navLinkClass =
-  'inline-flex items-center gap-1.5 whitespace-nowrap px-5 py-3 font-display text-base font-semibold text-ed-ink-2 no-underline transition-colors hover:bg-ed-navy-tint hover:text-ed-navy';
+  'press my-2 inline-flex items-center gap-1.5 whitespace-nowrap rounded-full px-5 py-2 font-display text-base font-semibold no-underline transition-colors';
+const navIdle = 'text-white/85 hover:bg-white/10 hover:text-white';
+const navActive = 'bg-hero-gold text-ed-navy-ink shadow-md shadow-black/20';
 
 const mobileLinkClass =
   'flex w-full items-center justify-between px-4 py-3 font-display text-base font-semibold text-ed-ink-2 hover:bg-ed-navy-tint hover:text-ed-navy';
@@ -37,6 +39,14 @@ const Navbar: React.FC = () => {
   const [activeMenu, setActiveMenu] = useState<string | null>(null);
   const { t, i18n } = useTranslation('common');
   const headerRef = useRef<HTMLElement>(null);
+  const { pathname } = useLocation();
+  const isActive = (href: string) =>
+    href === '/'
+      ? pathname === '/'
+      : pathname.startsWith(href.split('/').slice(0, 2).join('/'));
+  const brandRest = SITE_NAME.startsWith('Better')
+    ? SITE_NAME.slice('Better'.length)
+    : '';
 
   // Publish the sticky header's height so in-page anchors and sticky
   // sidebars can clear it (see --header-height in index.css).
@@ -95,10 +105,10 @@ const Navbar: React.FC = () => {
   return (
     <header
       ref={headerRef}
-      className="sticky top-0 z-50 border-b border-ed-rule bg-ed-paper"
+      className="sticky top-0 z-50 bg-ed-navy-ink text-white shadow-lg shadow-black/10"
     >
       {/* Utility strip */}
-      <div className="bg-ed-navy-2 text-white">
+      <div className="bg-black/25 text-white">
         <Container className="flex h-9 items-center justify-between gap-4">
           <span className="eyebrow hidden text-[10px] text-white/80 md:block">
             Republic of the Philippines
@@ -133,22 +143,33 @@ const Navbar: React.FC = () => {
             onClick={closeMenu}
           >
             <CheckCircle2
-              className="h-10 w-10 shrink-0 text-ed-navy max-md:h-8 max-md:w-8"
+              className="h-10 w-10 shrink-0 text-hero-gold max-md:h-8 max-md:w-8"
               aria-hidden
             />
-            <span className="font-display text-xl font-bold leading-tight tracking-[-0.01em] text-ed-ink max-md:text-lg">
-              {SITE_NAME}
-            </span>
+            {brandRest ? (
+              <span className="flex flex-col font-display font-bold leading-[0.95] tracking-[-0.01em]">
+                <span className="text-lg text-white max-md:text-base">
+                  Better
+                </span>
+                <span className="text-2xl text-hero-gold max-md:text-xl">
+                  {brandRest}
+                </span>
+              </span>
+            ) : (
+              <span className="font-display text-xl font-bold leading-tight tracking-[-0.01em] text-white max-md:text-lg">
+                {SITE_NAME}
+              </span>
+            )}
           </Link>
-          <p className="eyebrow hidden max-w-[300px] border-l border-ed-rule pl-6 text-[10px] leading-tight tracking-[0.16em] text-ed-ink-3 xl:block">
-            {t('site_description')}
+          <p className="hidden border-l border-white/25 pl-6 font-script text-xl text-white/90 lg:block">
+            Our Town. Our Home. A Better Camaligan.
           </p>
         </div>
 
         {isMeilisearchEnabled && (
           <Link
             to="/search"
-            className="hidden h-11 items-center gap-2.5 border border-ed-navy px-5 text-sm font-medium text-ed-navy no-underline transition-colors hover:bg-ed-navy hover:text-white lg:inline-flex"
+            className="press hidden h-11 items-center gap-2.5 rounded-full border border-white/40 px-5 text-sm font-medium text-white no-underline transition-colors hover:bg-white/10 lg:inline-flex"
           >
             <Search className="h-4 w-4" aria-hidden />
             Search
@@ -159,7 +180,7 @@ const Navbar: React.FC = () => {
         <button
           onClick={toggleMenu}
           aria-expanded={isOpen}
-          className="inline-flex items-center justify-center p-2 text-ed-ink hover:bg-ed-navy-tint hover:text-ed-navy lg:hidden"
+          className="press inline-flex items-center justify-center rounded-full p-2 text-white hover:bg-white/10 lg:hidden"
         >
           <span className="sr-only">
             {isOpen ? 'Close main menu' : 'Open main menu'}
@@ -173,18 +194,27 @@ const Navbar: React.FC = () => {
       </Container>
 
       {/* Desktop navigation */}
-      <nav className="hidden border-t border-ed-rule lg:block">
-        <Container className="flex items-center">
+      <nav className="hidden border-t border-white/10 lg:block">
+        <Container className="flex items-center gap-1">
+          <Link
+            to="/"
+            className={`${navLinkClass} ${isActive('/') ? navActive : navIdle}`}
+          >
+            Home
+          </Link>
           {mainNavigation.map(item => (
             <div key={item.label} className="group relative">
-              <Link to={item.href} className={navLinkClass}>
+              <Link
+                to={item.href}
+                className={`${navLinkClass} ${isActive(item.href) ? navActive : navIdle}`}
+              >
                 {navLabel(item.label)}
                 {item.children && (
                   <ChevronDown className="h-4 w-4" aria-hidden />
                 )}
               </Link>
               {item.children && (
-                <div className="invisible absolute left-0 z-50 min-w-64 border border-ed-rule bg-ed-paper py-2 opacity-0 transition-opacity duration-150 group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
+                <div className="invisible absolute left-0 z-50 min-w-64 overflow-hidden rounded-xl border border-ed-rule bg-ed-paper py-2 shadow-xl opacity-0 transition-opacity duration-150 group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
                   <div role="menu" aria-orientation="vertical">
                     {item.children.map(child => (
                       <Link
@@ -201,7 +231,10 @@ const Navbar: React.FC = () => {
               )}
             </div>
           ))}
-          <Link to="/about" className={navLinkClass}>
+          <Link
+            to="/about"
+            className={`${navLinkClass} ${isActive('/about') ? navActive : navIdle}`}
+          >
             About
           </Link>
         </Container>
@@ -209,7 +242,7 @@ const Navbar: React.FC = () => {
 
       {/* Mobile menu */}
       <div
-        className={`border-t border-ed-rule bg-ed-paper lg:hidden ${isOpen ? 'block' : 'hidden'}`}
+        className={`border-t border-ed-rule bg-ed-paper text-ed-ink lg:hidden ${isOpen ? 'block' : 'hidden'}`}
       >
         <Container className="space-y-1 px-0 py-3">
           {mainNavigation.map(item =>

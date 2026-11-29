@@ -61,7 +61,7 @@ export default function Hero() {
           <h1 className="mt-6 animate-slide-in font-display text-[clamp(40px,7vw,80px)] font-bold leading-[1.02] tracking-[-0.02em] text-white [animation-delay:80ms] [animation-fill-mode:both]">
             Better <span className="text-hero-gold">{GOVERNMENT_NAME}</span>
           </h1>
-          <p className="mt-4 animate-slide-in font-display text-[clamp(18px,2.4vw,26px)] font-semibold italic text-hero-gold [animation-delay:160ms] [animation-fill-mode:both]">
+          <p className="mt-4 animate-slide-in font-script text-[clamp(22px,3vw,32px)] text-hero-gold [animation-delay:160ms] [animation-fill-mode:both]">
             Our Town. Our Home. A Better {GOVERNMENT_NAME}.
           </p>
           <p className="mt-5 max-w-[680px] animate-slide-in text-lg leading-relaxed text-white/85 [animation-delay:240ms] [animation-fill-mode:both] max-md:text-base">
