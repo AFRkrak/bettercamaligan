@@ -1,9 +1,25 @@
-# legislative Department Pages
-# This file contains all the pages/governments/departments/legislative available under the Department
-#
+# Sangguniang Bayan (Municipal Council) of Camaligan, 2025–2028 term.
+# Source: DILG Region V, Masterlist of Local Officials 2025–2028
+# https://region5.dilg.gov.ph/wp-content/uploads/2026/05/Masterlist-of-Local-Officials-2025-2028.pdf
 layout: grid
-title: 'Legislative Department'
-description: 'Page Description'
+title: 'Sangguniang Bayan, 2025–2028'
+description: 'The Sangguniang Bayan is presided over by the Vice Mayor and has 8 elected members. Ex officio members (the Liga ng mga Barangay president and the SK Federation president) will be added once confirmed. Source: DILG Region V Masterlist of Local Officials 2025–2028.'
 pages:
-  - name: 'Councilor A'
-    description: 'Description'
+  - name: 'Felix Nicomedes Prado'
+    description: 'Municipal Vice Mayor, presiding officer'
+  - name: 'Neal Adrian Cariño Deleña'
+    description: 'Sangguniang Bayan Member'
+  - name: 'Gabriel Del Valle Flores, Jr.'
+    description: 'Sangguniang Bayan Member'
+  - name: 'John Paul Quintela Mendina'
+    description: 'Sangguniang Bayan Member'
+  - name: 'Leonardo Del Rosario Abias'
+    description: 'Sangguniang Bayan Member'
+  - name: 'Rodelio De Lara Punzalan'
+    description: 'Sangguniang Bayan Member'
+  - name: 'Sheila San Jose Aguid'
+    description: 'Sangguniang Bayan Member'
+  - name: 'Rosalina Esme Acosta Acabado'
+    description: 'Sangguniang Bayan Member'
+  - name: 'George Agapor Rabina'
+    description: 'Sangguniang Bayan Member'
