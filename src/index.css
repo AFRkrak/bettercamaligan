@@ -37,17 +37,45 @@
   --color-ed-red: #c8102e;
   --color-ed-red-ink: #8c0a20;
 
+  /* Hero gold: tagline and the main call to action on the navy band */
+  --color-hero-gold: #f5c542;
+
   /* Rare editorial accents — never interactive */
   --color-ed-sage: #4a6b5a;
   --color-ed-gold: #b8893a;
 
   /* Figtree speaks. Inter works. Mono labels. */
   --font-display: 'Figtree', ui-sans-serif, sans-serif;
+  /* Hand-lettered accent: taglines only, never body text */
+  --font-script: 'Kaushan Script', cursive;
 
   --container-page: 94rem; /* matches bettergov.ph max-w-page */
 
   --animate-fade-in: fadeIn 0.5s ease-in-out;
   --animate-slide-in: slideIn 0.5s ease-out;
+  --animate-page-in: pageIn 0.35s ease-out;
+  --animate-bounce-slow: bounceSlow 2.4s ease-in-out infinite;
+
+  @keyframes bounceSlow {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-6px);
+    }
+  }
+
+  @keyframes pageIn {
+    0% {
+      transform: translateY(8px);
+      opacity: 0;
+    }
+    100% {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
 
   @keyframes fadeIn {
     0% {
@@ -138,4 +166,151 @@
 
 .sticky-table tbody tr:hover td:first-child {
   background-color: var(--color-ed-paper-2);
+}
+
+/* ---- Motion ---------------------------------------------------------- */
+
+/* Press feedback: buttons and cards dip slightly when tapped */
+.press {
+  transition-property:
+    transform, box-shadow, border-color, background-color, color, filter;
+  transition-duration: 180ms;
+}
+.press:active {
+  transform: scale(0.97) !important;
+}
+
+/* Scroll reveal (see Reveal.tsx) */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 0.6s ease-out,
+    transform 0.6s ease-out;
+}
+.reveal-in {
+  opacity: 1;
+  transform: none;
+}
+
+/* Slow drifting waves in the home page hero */
+.hero-wave {
+  animation: heroWave 18s linear infinite;
+}
+.hero-wave-slow {
+  animation-duration: 28s;
+  animation-direction: reverse;
+}
+@keyframes heroWave {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Respect people who turn animations off on their device */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Barangay names on the map */
+.leaflet-tooltip.bgy-name {
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  padding: 0;
+  color: var(--color-ed-navy-ink);
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-shadow:
+    0 0 3px #fff,
+    0 0 3px #fff;
+  pointer-events: none;
+}
+.map-satellite .leaflet-tooltip.bgy-name {
+  color: #fff;
+  text-shadow:
+    0 1px 3px rgb(0 0 0 / 0.9),
+    0 0 2px rgb(0 0 0 / 0.9);
+}
+.leaflet-tooltip.bgy-name::before {
+  display: none;
+}
+.hide-bgy-names .leaflet-tooltip.bgy-name,
+.hide-small-names .leaflet-tooltip.bgy-name-small {
+  display: none;
+}
+.leaflet-container {
+  font-family: var(--font-sans);
+}
+.leaflet-bar a {
+  width: 36px !important;
+  height: 36px !important;
+  line-height: 36px !important;
+}
+
+/* The highlighted barangay outline draws itself in */
+.shape-draw {
+  stroke-dasharray: 400;
+  animation: shapeDraw 1s ease-out both;
+}
+@keyframes shapeDraw {
+  from {
+    stroke-dashoffset: 400;
+    fill-opacity: 0;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* Keep the map credits small so they don't cover the map on phones */
+.leaflet-container .leaflet-control-attribution {
+  font-size: 10px;
+  line-height: 1.35;
+  padding: 2px 6px;
+  border-top-left-radius: 6px;
+}
+@media (max-width: 640px) {
+  .leaflet-container .leaflet-control-attribution {
+    font-size: 8.5px;
+    max-width: 70%;
+  }
+}
+
+/* "Bicol River" written along the river */
+.river-label span {
+  display: block;
+  transform: translate(-50%, -50%) rotate(-8deg);
+  white-space: nowrap;
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-style: italic;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #1d6fb8;
+  text-shadow:
+    0 0 3px #fff,
+    0 0 3px #fff;
+  pointer-events: none;
+}
+.map-satellite .river-label span {
+  color: #bfe3ff;
+  text-shadow:
+    0 1px 3px rgb(0 0 0 / 0.9),
+    0 0 2px rgb(0 0 0 / 0.9);
 }

@@ -1,4 +1,5 @@
-import * as LucideIcons from 'lucide-react';
+import { createElement } from 'react';
+import { getCategoryIcon } from '../../lib/categoryIcons';
 import Section from '../ui/Section';
 import Container from '../ui/Container';
 import Breadcrumbs from '../ui/Breadcrumbs';
@@ -34,15 +35,15 @@ export default function CategoryPage({
     );
   }
 
-  const Icon = LucideIcons[category.icon as keyof typeof LucideIcons] as
-    React.ComponentType<{ className?: string }> | undefined;
+  const Icon = getCategoryIcon(category.icon);
 
   return (
     <>
       <section className="border-b border-ed-rule bg-ed-paper-2 py-10 md:py-14">
         <Container>
           <Breadcrumbs className="mb-8" />
-          {Icon && <Icon className="mb-4 h-8 w-8 text-ed-navy" />}
+          {Icon &&
+            createElement(Icon, { className: 'mb-4 h-8 w-8 text-ed-navy' })}
           <div className="max-w-[850px]">
             <Heading>{category.category}</Heading>
             <Text size="lg" className="mb-0">

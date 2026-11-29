@@ -22,11 +22,15 @@ export default function LinkCard({
     <Link
       to={to}
       className={cn(
-        'group flex h-full flex-col border border-ed-rule bg-ed-paper p-6 text-ed-ink no-underline transition-colors hover:border-ed-ink',
+        'press group flex h-full flex-col rounded-xl border border-ed-rule bg-ed-paper p-6 text-ed-ink no-underline hover:-translate-y-1 hover:border-ed-navy hover:shadow-lg hover:shadow-ed-navy/10',
         className
       )}
     >
-      {icon && <div className="mb-4 text-ed-navy">{icon}</div>}
+      {icon && (
+        <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-lg bg-ed-navy-tint text-ed-navy transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-3">
+          {icon}
+        </div>
+      )}
       {eyebrow && <span className="eyebrow text-ed-navy">{eyebrow}</span>}
       <h3
         className={cn(
