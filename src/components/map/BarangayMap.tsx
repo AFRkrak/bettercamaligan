@@ -1,8 +1,9 @@
 import { useEffect, useRef } from 'react';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
-import type { Feature, FeatureCollection, Geometry } from 'geojson';
+import type { Feature, FeatureCollection, Geometry, Polygon } from 'geojson';
 import boundaries from '../../data/camaligan-barangays.json';
+import outline from '../../data/camaligan-outline.json';
 import { BARANGAYS } from '../../data/barangays';
 import { colorFor, type BaseLayer } from './mapStyle';
 
@@ -33,13 +34,10 @@ const TILES: Record<BaseLayer, { url: string; attribution: string }[]> = {
       attribution:
         'Imagery &copy; Esri, Maxar, Earthstar Geographics, and the GIS User Community',
     },
-    // Road and place names drawn on top of the photos
+    // Road names drawn on top of the photos. (Esri's place-name layer is left
+    // out: it puts several barangay names in the wrong places.)
     {
       url: `${ESRI}/Reference/World_Transportation/MapServer/tile/{z}/{y}/{x}`,
-      attribution: '',
-    },
-    {
-      url: `${ESRI}/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}`,
       attribution: '',
     },
   ],
@@ -50,6 +48,14 @@ const BOUNDARY_CREDIT =
 
 /** Barangays narrower than this (corner to corner) count as small. */
 const SMALL_METRES = 900;
+
+/** A spot in the Bicol River, inside Camaligan, for the river's name. */
+const RIVER_LABEL_AT: L.LatLngExpression = [13.6187, 123.1542];
+
+/** Camaligan's outer boundary as Leaflet rings (lat, lng). */
+const outlineRings = (
+  (outline as Feature<Polygon>).geometry.coordinates as number[][][]
+).map(ring => ring.map(([lng, lat]) => L.latLng(lat, lng)));
 
 const reducedMotion = () =>
   window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
@@ -63,6 +69,7 @@ export default function BarangayMap({
   const containerRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<L.Map | null>(null);
   const tilesRef = useRef<L.TileLayer[]>([]);
+  const maskRef = useRef<L.Polygon | null>(null);
   const layersRef = useRef(new Map<string, L.Path>());
   const selectedRef = useRef<string | null>(selected);
   const baseRef = useRef<BaseLayer>(baseLayer);
@@ -118,6 +125,41 @@ export default function BarangayMap({
       scrollWheelZoom: false, // don't hijack page scrolling
     });
     L.control.zoom({ position: 'bottomleft' }).addTo(map);
+
+    // Dim everything outside Camaligan and draw its border in red.
+    map.createPane('mask').style.zIndex = '350';
+    map.createPane('border').style.zIndex = '450';
+    const world = [
+      L.latLng(-89, -179),
+      L.latLng(-89, 179),
+      L.latLng(89, 179),
+      L.latLng(89, -179),
+    ];
+    maskRef.current = L.polygon([world, ...outlineRings], {
+      pane: 'mask',
+      stroke: false,
+      fillColor: '#06122b',
+      fillOpacity: 0.45,
+      interactive: false,
+    }).addTo(map);
+    L.polygon(outlineRings, {
+      pane: 'border',
+      color: '#ff3b30',
+      weight: 3,
+      fill: false,
+      interactive: false,
+    }).addTo(map);
+
+    // Name the Bicol River.
+    L.marker(RIVER_LABEL_AT, {
+      interactive: false,
+      keyboard: false,
+      icon: L.divIcon({
+        className: 'river-label',
+        html: '<span>Bicol River</span>',
+        iconSize: [0, 0],
+      }),
+    }).addTo(map);
     map.attributionControl.setPrefix(false);
     mapRef.current = map;
 
@@ -172,6 +214,7 @@ export default function BarangayMap({
       map.remove();
       mapRef.current = null;
       tilesRef.current = [];
+      maskRef.current = null;
       layers.clear();
     };
   }, []);
@@ -188,6 +231,9 @@ export default function BarangayMap({
       return layer;
     });
     layersRef.current.forEach((layer, psgc) => layer.setStyle(styleFor(psgc)));
+    maskRef.current?.setStyle({
+      fillOpacity: baseLayer === 'satellite' ? 0.45 : 0.22,
+    });
     containerRef.current?.classList.toggle(
       'map-satellite',
       baseLayer === 'satellite'
