@@ -50,7 +50,10 @@ export const footerNavigation = {
             label: category.category,
             href: `/services/${category.slug}`,
           })),
-        { label: 'Hotlines', href: '/philippines/hotlines' },
+        {
+          label: 'Hotlines',
+          href: '/services/disaster-preparedness/emergency-hotlines',
+        },
         { label: 'Holidays', href: '/philippines/holidays' },
       ],
     },
