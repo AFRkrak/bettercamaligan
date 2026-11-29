@@ -1,0 +1,11 @@
+# About Camaligan
+# Source: PhilAtlas, Camaligan, Camarines Sur profile (2020 Census of Population)
+# https://www.philatlas.com/luzon/r05/camarines-sur/camaligan.html
+
+pages:
+  - name: 'Municipal profile'
+    slug: 'municipal-profile'
+    description: 'Where Camaligan is, how big it is, and how many people live there, based on the 2020 census.'
+  - name: 'Barangays'
+    slug: 'barangays'
+    description: 'The 13 barangays of Camaligan and their populations in the 2020 and 2015 censuses.'
