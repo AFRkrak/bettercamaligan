@@ -1,5 +1,6 @@
 import * as LucideIcons from 'lucide-react';
 import LinkCard from '../ui/LinkCard';
+import Reveal from '../ui/Reveal';
 
 export interface CategoryGridItem {
   category: string;
@@ -24,14 +25,15 @@ export default function CategoryGrid({
 }) {
   return (
     <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-      {categories.map(category => (
-        <LinkCard
-          key={category.slug}
-          to={`${basePath}/${category.slug}`}
-          icon={getIcon(category.icon)}
-          title={category.category}
-          description={category.description}
-        />
+      {categories.map((category, i) => (
+        <Reveal key={category.slug} delay={(i % 4) * 70}>
+          <LinkCard
+            to={`${basePath}/${category.slug}`}
+            icon={getIcon(category.icon)}
+            title={category.category}
+            description={category.description}
+          />
+        </Reveal>
       ))}
     </div>
   );
