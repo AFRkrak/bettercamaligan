@@ -206,7 +206,32 @@ export default function BarangayMap({
       onSelectRef.current(null);
     });
 
-    const resize = new ResizeObserver(() => map.invalidateSize());
+    // Until the visitor pans or zooms, keep the view framed when the map's
+    // box changes size (fonts and the page layout can settle after the map
+    // starts, which used to leave it zoomed in too far).
+    let touched = false;
+    map.on('dragstart', () => (touched = true));
+    container
+      .querySelector('.leaflet-control-zoom')
+      ?.addEventListener('click', () => (touched = true));
+    container.addEventListener('wheel', () => (touched = true), {
+      passive: true,
+    });
+    const reframe = () => {
+      const layer = selectedRef.current
+        ? layers.get(selectedRef.current)
+        : null;
+      const bounds = layer ? (layer as L.Polygon).getBounds() : geo.getBounds();
+      map.fitBounds(bounds, {
+        ...fitOptions(layer ? 60 : 24),
+        maxZoom: 16,
+        animate: false,
+      });
+    };
+    const resize = new ResizeObserver(() => {
+      map.invalidateSize();
+      if (!touched) reframe();
+    });
     resize.observe(container);
 
     return () => {
