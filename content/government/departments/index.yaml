@@ -4,7 +4,7 @@
 pages:
   - name: 'Executive'
     slug: 'executive'
-    description: "Find out about your Mayor and Vice Mayor, including upcoming events, the Mayor's Community Assistance Program, mayoral history, and information about other historic roles in the local government unit."
+    description: 'Who the Mayor and Vice Mayor of Camaligan are for the 2025–2028 term, and what each office does.'
   - name: 'Legislative'
     slug: 'legislative'
     description: 'The Sangguniang Bayan (Municipal Council) of Camaligan is the legislative body of the municipality. It is presided over by the Vice Mayor and is made up of 8 elected councilors and ex officio members, as provided by the Local Government Code (RA 7160).'
