@@ -2,18 +2,18 @@
 # This file contains all the pages/services available under the Health Services category
 
 pages:
-  - name: 'Get free check-ups, basic medicines, and vaccines'
+  - name: 'Get a check-up at the Municipal Health Office'
     slug: 'get-free-check-ups-basic-medicines-and-vaccines'
-    description: 'Access free medical check-ups, basic medicines, and vaccination services provided by your local government.'
-    
-  - name: 'Access maternal care and child immunization'
+    description: 'Free outpatient consultations, Monday to Friday, 8 AM to 5 PM.'
+
+  - name: 'Prenatal care, birthing and child immunization'
     slug: 'access-maternal-care-and-child-immunization'
-    description: 'Information about maternal health services and child immunization programs available in your area.'
-    
-  - name: 'Go to the local hospital for treatment or confinement'
-    slug: 'go-to-the-local-hospital-for-treatment-or-confinement'
-    description: 'Details about local hospital services, treatment options, and confinement procedures.'
-    
-  - name: 'Join health programs (nutrition, dengue control, TB treatment)'
-    slug: 'join-health-programs-nutrition-dengue-control-tb-treatment'
-    description: 'Participate in various health programs including nutrition support, dengue control, and TB treatment initiatives.'
+    description: 'Free vaccines for babies 0–11 months, prenatal check-ups and assisted deliveries.'
+
+# Hidden until there is verified content for Camaligan. The pages that
+# came with the starter template described another LGU or did not exist.
+# Uncomment an entry once its .md page has real Camaligan content.
+#  - name: "Go to the local hospital for treatment or confinement"
+#    slug: "go-to-the-local-hospital-for-treatment-or-confinement"
+#  - name: "Join health programs (nutrition, dengue control, TB treatment)"
+#    slug: "join-health-programs-nutrition-dengue-control-tb-treatment"

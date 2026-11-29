@@ -1,0 +1,23 @@
+# Certificates, Clearances and Taxes Category Pages
+# Source for all pages: Municipality of Camaligan, Citizen's Charter 2019
+
+pages:
+  - name: 'Get copies of birth, marriage and death certificates'
+    slug: 'get-copies-of-birth-marriage-and-death-certificates'
+    description: 'Certified copies from the Municipal Civil Registrar, from PHP 50.'
+
+  - name: 'Register a birth'
+    slug: 'register-a-birth'
+    description: 'Register within 30 days of birth; fees and requirements for late registration.'
+
+  - name: 'Get a community tax certificate (cedula)'
+    slug: 'get-a-community-tax-certificate-cedula'
+    description: 'At the Municipal Treasurer’s Office, from PHP 5.'
+
+  - name: 'Get a Mayor’s clearance'
+    slug: 'get-a-mayors-clearance'
+    description: 'For employment and other purposes; PHP 80 with a police clearance.'
+
+  - name: 'Pay real property tax'
+    slug: 'pay-real-property-tax'
+    description: 'Pay yearly or quarterly at the Treasurer’s Office, and get a tax payment certificate.'
