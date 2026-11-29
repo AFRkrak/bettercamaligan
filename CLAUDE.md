@@ -123,6 +123,7 @@ Community-run portal for the **Municipality of Camaligan, Camarines Sur** (Bicol
 - Look: navy masthead with gold accents and a Kaushan Script tagline font (Google Fonts, taglines only).
 - The home page is the "Dagos po!" greeting, then the map (`ExploreSection`, shared with `/explore`), then Services and Government.
 - `/explore` is an interactive Leaflet map (satellite by default, Esri road and place labels on top, floating details card, search) (lazy-loaded, so Leaflet stays out of the main bundle). Census numbers for it and the home page facts bar live in `src/data/barangays.ts`; keep them in sync with `barangays.md`. Base maps: OpenStreetMap tiles and Esri World Imagery with Esri road names, credited on the map. Esri's place-name layer is left out on purpose: it puts barangay names in the wrong places.
+- Speed: pages other than Home are lazy-loaded; the map shows `MapPlaceholder` while Leaflet loads, and starts on the street map when the visitor has data saver on or a slow connection.
 - Motion: `Reveal` (fade in on scroll), `CountUp`, `.press` (tap feedback) and page fade-ins. All of it turns off when the visitor's device asks for reduced motion.
 - Don't use the official municipal seal or photos from camaligan.gov.ph without written permission from the LGU: the site is community-run, and the photos may belong to others.
 
@@ -143,6 +144,6 @@ Community-run portal for the **Municipality of Camaligan, Camarines Sur** (Bicol
 1. More Citizen's Charter services: agriculture (seeds and fertilizer, veterinary, fingerlings), building and occupancy permits, zoning clearances, marriage application, senior/PWD/solo parent IDs.
 2. Barangay officials (Punong Barangay, kagawad, SK chair) for the Barangays page, from an official source such as a DILG list.
 3. Ex officio Sangguniang Bayan members (Liga ng mga Barangay and SK Federation presidents), not yet published anywhere checked.
-4. Performance: the main JS bundle is about 1.27 MB (357 KB gzip); code-split it.
+4. Performance: done on the redesign branch (main bundle 1.27 MB to 278 KB, 88 KB gzip). Keep `src/lib/categoryIcons.ts` in use: never `import * as` from lucide-react.
 5. Map: add verified places (municipal hall, health centers, schools) as pins, each from an official source. Photos: use the owner's own photos, or LGU photos only with written permission.
 6. Template leftovers to review: the News, Guides, Reports, Public Consultations and Transparency government categories, and the Department of Education/Health/Transportation entries in `src/data/government.yaml`.

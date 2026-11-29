@@ -1,4 +1,4 @@
-import * as LucideIcons from 'lucide-react';
+import { getCategoryIcon } from '../../lib/categoryIcons';
 import LinkCard from '../ui/LinkCard';
 import Reveal from '../ui/Reveal';
 
@@ -10,9 +10,7 @@ export interface CategoryGridItem {
 }
 
 const getIcon = (name: string) => {
-  const IconComponent = LucideIcons[
-    name as keyof typeof LucideIcons
-  ] as React.ComponentType<{ className?: string }>;
+  const IconComponent = getCategoryIcon(name);
   return IconComponent ? <IconComponent className="h-6 w-6" /> : null;
 };
 

@@ -1,7 +1,10 @@
+import { lazy, Suspense } from 'react';
 import { MapPin } from 'lucide-react';
 import SEO from '../components/SEO';
 import Container from '../components/ui/Container';
-import ExploreSection from '../components/map/ExploreSection';
+import MapPlaceholder from '../components/map/MapPlaceholder';
+
+const ExploreSection = lazy(() => import('../components/map/ExploreSection'));
 
 export default function Explore() {
   return (
@@ -33,7 +36,9 @@ export default function Explore() {
             </div>
           </Container>
         </section>
-        <ExploreSection />
+        <Suspense fallback={<MapPlaceholder />}>
+          <ExploreSection />
+        </Suspense>
       </main>
     </>
   );

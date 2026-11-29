@@ -4,10 +4,6 @@ import Navbar from './components/layout/Navbar';
 import Footer from './components/layout/Footer';
 import Home from './pages/Home';
 import ScrollToTop from './components/ui/ScrollToTop';
-import Services from './pages/Services';
-import Document from './pages/Document';
-import Government from './pages/Government';
-import Search from './pages/Search';
 import { isMeilisearchEnabled } from './lib/meilisearch';
 import { lazy, Suspense } from 'react';
 import {
@@ -17,8 +13,17 @@ import {
   useLocation,
 } from 'react-router';
 
-// The map page pulls in Leaflet, so load it only when someone opens it.
+// Pages other than Home load only when someone opens them, so the first
+// visit downloads less. (The map page also pulls in Leaflet.)
 const Explore = lazy(() => import('./pages/Explore'));
+const Services = lazy(() => import('./pages/Services'));
+const Document = lazy(() => import('./pages/Document'));
+const Government = lazy(() => import('./pages/Government'));
+const Search = lazy(() => import('./pages/Search'));
+
+const pageLoading = (
+  <main className="flex-grow p-10 text-center text-ed-ink-2">Loading…</main>
+);
 
 /** Re-mounts on each page change so the new page fades in. */
 function PageTransition({ children }: { children: React.ReactNode }) {
@@ -39,40 +44,32 @@ function App() {
             <Navbar />
             <ScrollToTop />
             <PageTransition>
-              <Routes>
-                <Route path="/" element={<Home />} />
-                <Route
-                  path="/explore"
-                  element={
-                    <Suspense
-                      fallback={
-                        <main className="flex-grow p-10 text-center text-ed-ink-2">
-                          Loading map…
-                        </main>
-                      }
-                    >
-                      <Explore />
-                    </Suspense>
-                  }
-                />
-                <Route path="/services/:category" element={<Services />} />
-                <Route path="/services" element={<Services />} />
-                <Route
-                  path="/services/:category/:documentSlug"
-                  element={<Document categoryType="service" />}
-                />
-                <Route path="/government/:category" element={<Government />} />
-                <Route path="/government" element={<Government />} />
-                <Route
-                  path="/government/:category/:documentSlug"
-                  element={<Document categoryType="government" />}
-                />
-                {isMeilisearchEnabled && (
-                  <Route path="/search" element={<Search />} />
-                )}
-                <Route path="/:lang/:documentSlug" element={<Document />} />
-                <Route path="/:documentSlug" element={<Document />} />
-              </Routes>
+              <Suspense fallback={pageLoading}>
+                <Routes>
+                  <Route path="/" element={<Home />} />
+                  <Route path="/explore" element={<Explore />} />
+                  <Route path="/services/:category" element={<Services />} />
+                  <Route path="/services" element={<Services />} />
+                  <Route
+                    path="/services/:category/:documentSlug"
+                    element={<Document categoryType="service" />}
+                  />
+                  <Route
+                    path="/government/:category"
+                    element={<Government />}
+                  />
+                  <Route path="/government" element={<Government />} />
+                  <Route
+                    path="/government/:category/:documentSlug"
+                    element={<Document categoryType="government" />}
+                  />
+                  {isMeilisearchEnabled && (
+                    <Route path="/search" element={<Search />} />
+                  )}
+                  <Route path="/:lang/:documentSlug" element={<Document />} />
+                  <Route path="/:documentSlug" element={<Document />} />
+                </Routes>
+              </Suspense>
             </PageTransition>
             <Footer />
           </div>

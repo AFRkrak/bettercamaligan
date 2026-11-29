@@ -34,6 +34,22 @@ const pct = (n: number) =>
 const SORTED = [...BARANGAYS].sort((a, b) => a.name.localeCompare(b.name));
 const PANEL_WIDTH = 380;
 
+/**
+ * Satellite photos are heavy. On a slow connection, or when the visitor's
+ * phone has data saver on, start with the lighter street map instead.
+ */
+function startingLayer(): BaseLayer {
+  const c = (
+    navigator as Navigator & {
+      connection?: { saveData?: boolean; effectiveType?: string };
+    }
+  ).connection;
+  if (c?.saveData) return 'map';
+  if (c?.effectiveType && ['slow-2g', '2g', '3g'].includes(c.effectiveType))
+    return 'map';
+  return 'satellite';
+}
+
 /** True on screens wide enough for the card to float over the map. */
 function useWide() {
   const query = '(min-width: 1024px)';
@@ -55,7 +71,7 @@ function useWide() {
  */
 export default function ExploreSection() {
   const [selected, setSelected] = useState<string | null>(null);
-  const [baseLayer, setBaseLayer] = useState<BaseLayer>('satellite');
+  const [baseLayer, setBaseLayer] = useState<BaseLayer>(startingLayer);
   const [query, setQuery] = useState('');
   const [notFound, setNotFound] = useState('');
   const wide = useWide();
