@@ -92,7 +92,7 @@ Community-run portal for the **Municipality of Camaligan, Camarines Sur** (Bicol
 
 - **Live:** https://bettercamaligan.vercel.app (Vercel Hobby, auto-deploys `main`). Owner: `@AFRkrak`.
 - **Workflow:** one branch per change, then a pull request that the owner reviews and merges. Don't push to `main` directly.
-- **Credit:** the owner wants to do the work themselves, with Claude coaching (research, drafts, explanations). If Claude commits, the author is the owner (`AFRkrak`), branch names have no `claude/` prefix, and commits and PRs carry no Claude mention (no `Assisted-by`, "Generated with Claude Code" or `Co-Authored-By` lines), as the owner asked on 2026-11-29.
+- **Commits:** author is the owner (`AFRkrak`); use plain descriptive branch names and no tool attribution lines in commits or PRs.
 - **BetterLGU Directory:** registration is pending at jmacj/better-lgu-directory#521 (🟡 Work in Progress). Change the row to 🟢 Active once the content is complete.
 
 ### Content rules
