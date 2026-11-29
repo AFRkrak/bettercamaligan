@@ -14,16 +14,16 @@ Basic facts about the Municipality of Camaligan: where it is, how big it is, and
 | Island group              | Luzon                      |
 | Number of barangays       | 13                         |
 | Land area                 | 4.68 km² (1.81 sq mi)      |
+| Population (2024 census)  | 25,218                     |
+| Households (2024 census)  | 5,895                      |
 | Population (2020 census)  | 25,036                     |
 | Population (2015 census)  | 24,109                     |
-| Population density (2020) | about 5,350 people per km² |
+| Population density (2024) | about 5,390 people per km² |
 | Postal (ZIP) code         | 4401                       |
 
-Camaligan's land area is about 0.08% of Camarines Sur's total area. Its 2020 population was about 1.21% of the province's population.
+Camaligan's land area is about 0.08% of Camarines Sur's total area. Its 2024 population was about 1.22% of the province's population of 2,063,314.
 
-The population grew by 3.85% between the 2015 and 2020 censuses, an average of about 0.80% a year. Population density is the 2020 population divided by the land area.
-
-The Philippine Statistics Authority held a newer census in 2024. This page will be updated once the 2024 figure for Camaligan is confirmed.
+The population grew by 182 people (about 0.73%) between the 2020 and 2024 censuses, and by 3.85% between the 2015 and 2020 censuses. Population density is the 2024 population divided by the land area. The 2024 figures are as of July 1, 2024.
 
 ---
 
@@ -35,4 +35,4 @@ Each of the 13 barangays also has its own elected barangay officials. See the [B
 
 ---
 
-_Source: PhilAtlas, [Camaligan, Province of Camarines Sur](https://www.philatlas.com/luzon/r05/camarines-sur/camaligan.html), based on the Philippine Statistics Authority's 2015 and 2020 censuses. Checked November 29, 2026._
+_Sources: Philippine Statistics Authority, [2024 Census of Population, Region V Statistical Table](https://psa.gov.ph/statistics/population-and-housing/stat-tables), Tables 1 and 2 (Camarines Sur), population as of July 1, 2024. PhilAtlas, [Camaligan, Province of Camarines Sur](https://www.philatlas.com/luzon/r05/camarines-sur/camaligan.html), based on the Philippine Statistics Authority's 2015 and 2020 censuses. Both checked November 29, 2026._
