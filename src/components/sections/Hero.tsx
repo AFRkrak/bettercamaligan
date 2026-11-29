@@ -55,10 +55,25 @@ export default function Hero() {
 
       <Container className="relative py-16 md:py-24">
         <div className="max-w-[880px]">
-          <p className="eyebrow animate-slide-in text-white/70">
-            Camarines Sur · Bicol Region · Community-run portal
+          <div className="flex animate-slide-in flex-wrap items-center gap-3">
+            <p className="eyebrow text-white/70">
+              Camarines Sur · Bicol Region · Community-run portal
+            </p>
+            <span
+              className="rounded-full border border-hero-gold/60 px-3 py-0.5 font-display text-xs font-bold uppercase tracking-[0.18em] text-hero-gold"
+              title="Founded June 5, 1795; a municipality since 1902"
+            >
+              Since 1795
+            </span>
+          </div>
+          <p
+            lang="bcl"
+            className="mt-6 animate-slide-in font-script text-[clamp(30px,4.5vw,52px)] leading-none text-hero-gold [animation-delay:40ms] [animation-fill-mode:both]"
+          >
+            Dagos po!
+            <span className="sr-only"> (Welcome!)</span>
           </p>
-          <h1 className="mt-6 animate-slide-in font-display text-[clamp(40px,7vw,80px)] font-bold leading-[1.02] tracking-[-0.02em] text-white [animation-delay:80ms] [animation-fill-mode:both]">
+          <h1 className="mt-3 animate-slide-in font-display text-[clamp(40px,7vw,80px)] font-bold leading-[1.02] tracking-[-0.02em] text-white [animation-delay:80ms] [animation-fill-mode:both]">
             Better <span className="text-hero-gold">{GOVERNMENT_NAME}</span>
           </h1>
           <p className="mt-4 animate-slide-in font-script text-[clamp(22px,3vw,32px)] text-hero-gold [animation-delay:160ms] [animation-fill-mode:both]">
