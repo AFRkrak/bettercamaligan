@@ -1,7 +1,10 @@
 import { useEffect, useState } from 'react';
 import { prefersReducedMotion, useInView } from '../../hooks/useInView';
 
-/** Counts from 0 up to `value` once it scrolls into view. */
+/**
+ * Shows `value`, and counts up to it from 0 the first time it scrolls into
+ * view. The real number is shown before then, so it is never stuck at 0.
+ */
 export default function CountUp({
   value,
   decimals = 0,
@@ -11,15 +14,12 @@ export default function CountUp({
   decimals?: number;
   duration?: number;
 }) {
-  const { ref, inView } = useInView<HTMLSpanElement>();
-  const [shown, setShown] = useState(0);
+  const { ref, inView } = useInView<HTMLSpanElement>('0px');
+  const [shown, setShown] = useState(value);
 
   useEffect(() => {
     if (!inView) return;
-    if (prefersReducedMotion()) {
-      setShown(value);
-      return;
-    }
+    if (prefersReducedMotion()) return;
     let frame = 0;
     const start = performance.now();
     const tick = (now: number) => {
