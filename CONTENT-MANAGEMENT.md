@@ -188,13 +188,9 @@ Department pages support `{PLACEHOLDER}` tokens that are automatically replaced 
 
 ```json
 {
-  "GOVERNMENT_NAME": "Lapu Lapu City",
-  "MAYOR": "Ma. Cynthia K. Chan",
-  "MAYOR_HE_SHE": "she",
-  "HONORIFIC_TITLE": "Honorable",
-  "VICE_MAYOR": "Celedonio B. Sitoy",
-  "VICE_MAYOR_HE_SHE": "he",
-  "YEAR_ELECTED": "2022"
+  "GOVERNMENT_NAME": "Municipality of Camaligan",
+  "MAYOR": "Diano San Juan Ibardaloza, Jr.",
+  "VICE_MAYOR": "Felix Nicomedes Prado"
 }
 ```
 
@@ -257,7 +253,7 @@ _Italic text_
 ### Horizontal Lines
 
 ```markdown
----
+***
 ```
 
 ### Blockquotes

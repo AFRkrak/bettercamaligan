@@ -1,5 +1,10 @@
 # 🏛️ Local Government Website Starter Kit - Summary
 
+> **Note for BetterCamaligan contributors:** this file is historical. It was written by the
+> starter kit's author and describes how the kit was made from the Lapu-Lapu City website.
+> All Lapu-Lapu content has since been removed from BetterCamaligan; the site's content now
+> comes from official Camaligan sources (DILG, the Citizen's Charter and camaligan.gov.ph).
+
 ## 📋 Audit Results & Recommendations
 
 ### ✅ **What's Already Generic/Reusable**
