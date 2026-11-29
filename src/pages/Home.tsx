@@ -3,6 +3,7 @@ import Hero from '../components/sections/Hero';
 import ServicesSection from '../components/home/ServicesSection';
 import GovernmentActivitySection from '../components/home/GovernmentActivitySection';
 import SEO from '../components/SEO';
+import MapPlaceholder from '../components/map/MapPlaceholder';
 
 // The map pulls in Leaflet, so it loads separately from the rest of the page.
 const ExploreSection = lazy(() => import('../components/map/ExploreSection'));
@@ -17,13 +18,7 @@ const Home: React.FC = () => {
       />
       <main className="flex-grow">
         <Hero />
-        <Suspense
-          fallback={
-            <div className="bg-ed-navy-ink py-24 text-center text-white/70">
-              Loading map…
-            </div>
-          }
-        >
+        <Suspense fallback={<MapPlaceholder />}>
           <ExploreSection />
         </Suspense>
         <div id="services" className="scroll-mt-24">
