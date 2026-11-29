@@ -46,12 +46,25 @@
 
   /* Figtree speaks. Inter works. Mono labels. */
   --font-display: 'Figtree', ui-sans-serif, sans-serif;
+  /* Hand-lettered accent: taglines only, never body text */
+  --font-script: 'Kaushan Script', cursive;
 
   --container-page: 94rem; /* matches bettergov.ph max-w-page */
 
   --animate-fade-in: fadeIn 0.5s ease-in-out;
   --animate-slide-in: slideIn 0.5s ease-out;
   --animate-page-in: pageIn 0.35s ease-out;
+  --animate-bounce-slow: bounceSlow 2.4s ease-in-out infinite;
+
+  @keyframes bounceSlow {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-6px);
+    }
+  }
 
   @keyframes pageIn {
     0% {
@@ -212,16 +225,69 @@
   }
 }
 
-/* Barangay name shown when hovering the map */
-.leaflet-tooltip.bgy-label {
+/* Barangay names on the map */
+.leaflet-tooltip.bgy-name {
   border: 0;
-  border-radius: 9999px;
-  background: var(--color-ed-navy-ink);
-  color: #fff;
-  font-weight: 600;
-  padding: 3px 10px;
-  box-shadow: 0 2px 8px rgb(0 0 0 / 0.25);
+  background: transparent;
+  box-shadow: none;
+  padding: 0;
+  color: var(--color-ed-navy-ink);
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-shadow:
+    0 0 3px #fff,
+    0 0 3px #fff;
+  pointer-events: none;
 }
-.leaflet-tooltip.bgy-label::before {
+.map-satellite .leaflet-tooltip.bgy-name {
+  color: #fff;
+  text-shadow:
+    0 1px 3px rgb(0 0 0 / 0.9),
+    0 0 2px rgb(0 0 0 / 0.9);
+}
+.leaflet-tooltip.bgy-name::before {
   display: none;
+}
+.hide-bgy-names .leaflet-tooltip.bgy-name,
+.hide-small-names .leaflet-tooltip.bgy-name-small {
+  display: none;
+}
+.leaflet-container {
+  font-family: var(--font-sans);
+}
+.leaflet-bar a {
+  width: 36px !important;
+  height: 36px !important;
+  line-height: 36px !important;
+}
+
+/* The highlighted barangay outline draws itself in */
+.shape-draw {
+  stroke-dasharray: 400;
+  animation: shapeDraw 1s ease-out both;
+}
+@keyframes shapeDraw {
+  from {
+    stroke-dashoffset: 400;
+    fill-opacity: 0;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* Keep the map credits small so they don't cover the map on phones */
+.leaflet-container .leaflet-control-attribution {
+  font-size: 10px;
+  line-height: 1.35;
+  padding: 2px 6px;
+  border-top-left-radius: 6px;
+}
+@media (max-width: 640px) {
+  .leaflet-container .leaflet-control-attribution {
+    font-size: 8.5px;
+    max-width: 70%;
+  }
 }
