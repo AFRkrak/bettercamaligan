@@ -75,7 +75,7 @@ Example: `{MAYOR}` in the markdown is replaced with the `MAYOR` value from `exec
 
 ### Environment Variables
 
-The app uses `VITE_GOVERNMENT_NAME` (referenced in `Services.tsx`) for branding. Additional env vars are configured via the setup script.
+Site identity comes from `src/lib/site.ts` (`SITE_NAME` = BetterCamaligan, `GOVERNMENT_NAME` = Camaligan). `VITE_SITE_NAME` and `VITE_GOVERNMENT_NAME` override them; the Vercel project currently sets no env vars. See `env.example`.
 
 ### UI Components
 
@@ -85,3 +85,49 @@ Reusable primitives live in `src/components/ui/`: `Section`, `Heading`, `Text`, 
 
 - Single quotes, 2-space indentation, trailing commas (ES5), semicolons, 80-char line width (enforced by Prettier)
 - Arrow functions omit parens for single arguments
+
+## Project status (BetterCamaligan)
+
+Community-run portal for the **Municipality of Camaligan, Camarines Sur** (Bicol Region), part of the BetterGov.ph / BetterLGU effort. It is **not** the official LGU site; never describe it as official.
+
+- **Live:** https://bettercamaligan.vercel.app (Vercel Hobby, auto-deploys `main`). Owner: `@AFRkrak`.
+- **Workflow:** one branch per change, then a pull request that the owner reviews and merges. Don't push to `main` directly.
+- **BetterLGU Directory:** registration is pending at jmacj/better-lgu-directory#521 (🟡 Work in Progress). Change the row to 🟢 Active once the content is complete.
+
+### Content rules
+
+- Publish only facts confirmed by an official source, and cite the source on the page. Leave out anything unconfirmed, especially phone numbers, fees and names.
+- AI-drafted research (Gemini, ChatGPT, Claude) is a lead, not a source. Gemini's research got 3 of the 8 councilor names wrong, so check every name against the DILG list.
+- Avoid "City" wording (Camaligan is a municipality; its council is the Sangguniang Bayan) and gendered pronouns for officials.
+
+### Verified sources
+
+| Topic                       | Source                                                                                                                                                                  |
+| --------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Officials 2025–2028         | DILG Region V Masterlist of Local Officials 2025–2028 (region5.dilg.gov.ph)                                                                                             |
+| Officials 2022–2025         | DILG Region V List of Local Officials 2022–2025                                                                                                                         |
+| Hotlines, email, Facebook   | camaligan.gov.ph/contact-us (blocks automated fetching; the owner supplied a screenshot on 2026-11-29)                                                                  |
+| Services, fees and steps    | LGU Camaligan Citizen's Charter **2019** (1st edition), camaligan.gov.ph/citizen-charter. PDF page = charter page + 1. Pages must say fees may have changed since 2019. |
+| Barangays, area, population | PhilAtlas: 13 barangays, 4.68 km², 25,036 people (2020 census). The 2024 census figure is unverified.                                                                   |
+
+### History to know
+
+- The starter template's service pages described **Lapu-Lapu City, Cebu** (old Mayor names, barangays, colleges, AI citation markers). They were deleted in PR #4. `STARTER-KIT-SUMMARY.md` and `scripts/setup-starter-kit.js` still mention Lapu-Lapu or Cebu on purpose, as history and as a generic example.
+- Unverified service links are **commented out** in each `content/services/*/index.yaml`. Uncomment one only after writing its `.md` page from an official source. Sections with no pages show a "being prepared" notice (`CategoryPage.tsx`).
+- `Document.tsx` allows `tel:` links on top of react-markdown's default URL filter.
+
+### Done
+
+- PR #1: branding defaults, community-run wording, Sangguniang Bayan naming
+- PR #2: officials from DILG 2025–2028 (Executive and Legislative pages)
+- PR #3: emergency hotlines page (`/services/disaster-preparedness/emergency-hotlines`)
+- PR #4: 11 service pages from the Citizen's Charter; new "Certificates, Clearances and Taxes" section
+- PR #5: Lapu-Lapu examples removed from the developer docs
+
+### To do
+
+1. More Citizen's Charter services: agriculture (seeds and fertilizer, veterinary, fingerlings), building and occupancy permits, zoning clearances, marriage application, senior/PWD/solo parent IDs.
+2. Barangays and municipal profile page (data above is verified; needs a page or section).
+3. Ex officio Sangguniang Bayan members (Liga ng mga Barangay and SK Federation presidents), not yet published anywhere checked.
+4. Performance: the main JS bundle is about 1.27 MB (357 KB gzip); code-split it.
+5. Template leftovers to review: the News, Guides, Reports, Public Consultations and Transparency government categories, and the Department of Education/Health/Transportation entries in `src/data/government.yaml`.
