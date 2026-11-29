@@ -1,41 +1,29 @@
-# Municipality of Camaligan Government: Free Health Services
+# Get a check-up at the Municipal Health Office
 
-The Municipality of Camaligan Government offers free **check-ups, medicines, and vaccines** through the City Health Office (CHO), barangay health centers, and partner programs.
-
----
-
-## 1. Free Medical Check-ups
-
-| Service              | Where                        | Schedule                                     | Requirements                                              |
-| -------------------- | ---------------------------- | -------------------------------------------- | --------------------------------------------------------- |
-| General consultation | City/Barangay Health Centers | Mon–Fri, 8 AM–5 PM (varies by health center) | Individual Treatment Record (ITR) — issued on first visit |
+The Municipal Health Office (MHO) gives free outpatient consultations to diagnose and treat illness, and gives out medicines when available.
 
 ---
 
-## 2. Free Basic Medicines
+## At a glance
 
-| Service                                          | Where                                    | Schedule           | Requirements                                                                                     |
-| ------------------------------------------------ | ---------------------------------------- | ------------------ | ------------------------------------------------------------------------------------------------ |
-| Free basic medicines                             | City Health Office (CHO) pharmacy        | Mon–Fri, 8 AM–5 PM | Doctor’s prescription and/or referral from hospital/clinic                                       |
-| Medicines for indigent seniors (MAIFIPP program) | Partner pharmacies (Basak, Carajay, Ibo) | Pharmacy hours     | Must be an indigent senior citizen, bona fide resident; coverage caps (e.g., ₱3,000 out-patient) |
+|                   |                                                             |
+| ----------------- | ----------------------------------------------------------- |
+| **Office**        | Municipal Health Office                                     |
+| **Who can avail** | Anyone                                                      |
+| **Fee**           | None                                                        |
+| **Schedule**      | Monday to Friday, 8:00 AM to 5:00 PM                        |
+| **Bring**         | Your family card (first-time patients are issued one)       |
+| **Usual time**    | About 48 minutes                                            |
+| **Contact**       | Municipal Health Office, [0929 378 1982](tel:+639293781982) |
+
+## Steps
+
+1. Go to the Health Office and tell the staff on duty what you need. Have your family card ready for the midwife on duty.
+2. The midwife records your details and interviews you. First-time patients are given a family card.
+3. You are referred to the nurse or physician, who examines you, prescribes medicine and gives medical advice.
+4. If needed, you are referred for laboratory tests.
+5. You go back to admissions for record keeping and to receive medicines, if available.
 
 ---
 
-## 3. Free Vaccines & Immunization
-
-| Beneficiary       | Vaccine/Service                                          | Where                        | Schedule                        | Requirements                                             |
-| ----------------- | -------------------------------------------------------- | ---------------------------- | ------------------------------- | -------------------------------------------------------- |
-| Children          | BCG, Pentavalent, OPV/IPV, MMR, Hepatitis B, PCV13 (EPI) | Barangay Health Centers      | Typically Wednesdays, 8 AM–4 PM | ECCD card (first-timers can get one onsite)              |
-| Pregnant women    | Tetanus Toxoid vaccine + supplements                     | Barangay Health Centers      | During prenatal services        | Proof of pregnancy, ECCD/record                          |
-| Animal bite cases | Anti-rabies vaccine (first dose free)                    | Animal Bite Treatment Center | Clinic hours                    | Proof of Camaligan residency (e.g., voter’s certificate) |
-
----
-
-## How to Avail
-
-1. **Check-ups** → Go to your Barangay Health Center or City Health Office; first-timers will be issued an ITR.
-2. **Medicines** → Bring a doctor’s prescription/referral; submit at CHO pharmacy window.
-3. **Child immunization** → Visit your barangay health center on immunization day with ECCD card.
-4. **Pregnancy services** → Attend prenatal visits at the barangay health center for free vaccine and supplements.
-5. **Anti-rabies** → Report to the Animal Bite Treatment Center; bring proof of residency.
-6. **Senior citizen medicines** → Visit participating partner pharmacies; follow MAIFIPP guidelines.
+_Source: Municipality of Camaligan, [Citizen's Charter 2019 (1st Edition)](https://camaligan.gov.ph/citizen-charter/), pages 108–109. Fees and steps may have changed since 2019, so please confirm with the office before you go._

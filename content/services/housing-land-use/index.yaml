@@ -1,15 +1,14 @@
 # Housing & Land Use Category Pages
 # This file contains all the pages/services available under the Housing & Land Use category
 
-pages:
-  - name: 'Apply for socialized housing or relocation projects'
-    slug: 'apply-for-socialized-housing-or-relocation-projects'
-    description: 'Information about applying for socialized housing and relocation projects from your local government.'
-    
-  - name: 'Request zoning, land use, or building permits'
-    slug: 'request-zoning-land-use-or-building-permits'
-    description: 'How to request zoning, land use, and building permits from your local government.'
-    
-  - name: 'Ask about available relocation sites in case of demolition'
-    slug: 'ask-about-available-relocation-sites-in-case-of-demolition'
-    description: 'Information about available relocation sites in case of demolition or displacement.'
+pages: []
+
+# Hidden until there is verified content for Camaligan. The pages that
+# came with the starter template described another LGU or did not exist.
+# Uncomment an entry once its .md page has real Camaligan content.
+#  - name: "Apply for socialized housing or relocation projects"
+#    slug: "apply-for-socialized-housing-or-relocation-projects"
+#  - name: "Request zoning, land use, or building permits"
+#    slug: "request-zoning-land-use-or-building-permits"
+#  - name: "Ask about available relocation sites in case of demolition"
+#    slug: "ask-about-available-relocation-sites-in-case-of-demolition"

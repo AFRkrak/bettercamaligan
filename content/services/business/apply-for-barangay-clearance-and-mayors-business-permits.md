@@ -1,65 +1,48 @@
-# How to Set Up a Business Partnership
+# Get or renew a business permit
 
-## Step 1: Register with SEC
+All businesses in Camaligan need a **Business License and Mayor's Permit**, and must pay business taxes, **before they start operating**.
 
-**Prepare documents:**
+---
 
-- Partnership name (check via [SEC eSPARC](https://espac.sec.gov.ph/))
-- Notarized Articles of Partnership
-- IDs/TINs of partners, office address, capital structure
+## When to apply
 
-**File online** through [SEC eSPARC](https://espac.sec.gov.ph/) and pay fees.
+- **New businesses:** before you start operating.
+- **Renewal:** every year from **January 1 to 20**.
 
-**Output:** SEC Certificate of Recording + Approved Business Name
+## How business tax is computed
 
-## Step 2: Apply for Business Permit
+- **New businesses:** based on your capitalization.
+- **Existing businesses:** a percentage of your gross sales or receipts for the year, declared in a sworn declaration signed before a notary public.
+- You can pay **annually, semi-annually or quarterly**. If you pay in parts, pay within the first 20 days of the 7th month or of each quarter.
 
-Go to **Municipality of Camaligan BPLO** (Business Permit and Licensing Office).
+## Fees
 
-**Requirements:**
+| Fee                           | Amount                                       |
+| ----------------------------- | -------------------------------------------- |
+| Building Inspection Permit    | PHP 100.00                                   |
+| Business Plate (new business) | PHP 350.00                                   |
+| Business Sticker (renewal)    | PHP 75.00                                    |
+| Fire Inspection Fee           | PHP 100.00                                   |
+| Mayor's Permit                | PHP 250.00 (depends on the kind of business) |
+| Occupation Fee                | PHP 50.00                                    |
+| Sanitary Inspection Fee       | PHP 200.00                                   |
+| Weights and Measures          | PHP 100.00                                   |
+| Zoning Fee                    | PHP 200.00                                   |
 
-- Unified Application Form
-- SEC Certificate of Registration + Articles of Partnership
-- Occupancy Permit (if owner) OR Lease Contract (if renting)
-- Community Tax Certificate (CTC)
+Business tax is added on top of these, based on your type of business and capitalization or gross receipts.
 
-Apply in person or online via [Camaligan Online Business Permit Portal](https://businesspermit.lapulapucity.gov.ph/).
+## Clearances
 
-> Note: Inspections may include zoning, sanitary, and fire safety checks.
+Clearances from the **Municipal Engineering Office**, **Bureau of Fire Protection**, **Municipal Planning and Development Office (zoning)** and **Municipal Health Office** are part of the process. The charter says these offices prepare their clearances before January of the following year for renewing businesses.
 
-## Step 3: Register with BIR
+## Where to go
 
-File at the **BIR Revenue District Office (RDO)** where your office is located.
+**Municipal Treasurer's Office**, Municipal Hall, Camaligan.
 
-- Fill out [BIR Form 1903](https://www.bir.gov.ph/images/1903%20Jan%202024.pdf)
-- Submit SEC Certificate + Articles of Partnership + valid IDs
-- Pay registration fee + Documentary Stamp Tax (DST)
+## Closing a business
 
-**Within 30 days of receiving BIR Certificate:**
+If your business stops operating or changes owner, file an **Application for Business Retirement** at the Treasurer's Office. Bring the form (2 originals), a barangay certification that the business has closed (1 original, 1 photocopy) and last year's permit (1 photocopy). Fees: PHP 50.00 certification fee and PHP 30.00 documentary stamp.
 
-- Apply for Authority to Print Receipts (Form 1906) OR enroll in e-invoicing
-- Register your Books of Accounts
+---
 
-## Step 4: Register as Employer (if hiring)
-
-Enroll with:
-
-- [SSS](https://www.sss.gov.ph/)
-- [PhilHealth](https://www.philhealth.gov.ph/)
-- [Pag-IBIG](https://www.pagibigfund.gov.ph/)
-
-## Process Flow
-
-1. SEC name check + register via [SEC eSPARC](https://espac.sec.gov.ph/)
-2. Secure Barangay Certification + site/lease documents
-3. Apply for Business Permit at [Camaligan BPLO](https://businesspermit.lapulapucity.gov.ph/)
-4. File BIR Form 1903 → apply ATP → register books
-
-## Document Checklist
-
-- [ ] SEC Articles of Partnership + SEC Certificate
-- [ ] Lease Contract OR Occupancy/Building docs
-- [ ] Camaligan BPLO Unified Application Form + CTC
-- [ ] BIR Form 1903, IDs, ATP/Books
-
-With these steps, your partnership in Municipality of Camaligan will be fully compliant and ready to operate!
+_Source: Municipality of Camaligan, [Citizen's Charter 2019 (1st Edition)](https://camaligan.gov.ph/citizen-charter/), pages 172–173. Fees and steps may have changed since 2019, so please confirm with the office before you go._

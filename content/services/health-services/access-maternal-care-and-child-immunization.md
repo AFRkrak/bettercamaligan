@@ -1,49 +1,47 @@
-# Access Maternal Care & Child Immunization — Municipality of Camaligan
+# Prenatal care, birthing and child immunization
 
-The City Health Office (CHO) and barangay health centers provide **prenatal care**, **family planning**, and **free routine child immunization** for residents.
-
----
-
-## Maternal Care (Prenatal & Related Services)
-
-| Service                                                             | Where                       | Schedule                                                               | Requirements                                    | Cost                                                       |
-| ------------------------------------------------------------------- | --------------------------- | ---------------------------------------------------------------------- | ----------------------------------------------- | ---------------------------------------------------------- |
-| Prenatal check-ups (by midwife/nurse; physician referral as needed) | **Barangay Health Centers** | Mon–Fri (typical clinic hours; varies by center)                       | Prenatal record (issued/updated at first visit) | **Free**                                                   |
-| Family Planning counseling & methods                                | **Barangay Health Centers** | Mon–Fri **8:00 AM–4:00 PM**; Sat **8:00 AM–1:00 PM** (except holidays) | Personal appearance for counseling              | **Free** counseling (methods per DOH program availability) |
-
-**Tip:** Bring any previous prenatal card/records and a valid ID. If you’re new, staff will register you and issue the needed record at the health center.
+The Municipal Health Office gives prenatal care to pregnant women, assists normal deliveries, and vaccinates babies under one year old.
 
 ---
 
-## Child Immunization (EPI)
+## Child immunization
 
-Routine childhood vaccines are provided **free** under the Expanded Program on Immunization (EPI).
+Children **0 to 11 months old** are given **BCG, OPV, DPT, Hepatitis B and measles** vaccines.
 
-| Age/Visit                          | Vaccines (examples)                                                        | Where                       | Regular Day/Time                                  | Requirements                          | Cost     |
-| ---------------------------------- | -------------------------------------------------------------------------- | --------------------------- | ------------------------------------------------- | ------------------------------------- | -------- |
-| Birth–12 months (per DOH schedule) | **BCG**, **Pentavalent**, **OPV/IPV**, **MMR**, **Hepatitis B**, **PCV13** | **Barangay Health Centers** | **Wednesdays, 8:00 AM–4:00 PM** (except holidays) | **ECCD card** (issued on first visit) | **Free** |
+|           |                                                                                                                                 |
+| --------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| **Where** | Municipal (Main) Health Center, or your Barangay Health Center                                                                  |
+| **When**  | Main Health Center: every **3rd Wednesday of the month**, 8:00 AM to 5:00 PM. Barangay Health Centers have their own schedules. |
+| **Fee**   | None                                                                                                                            |
+| **Bring** | The baby's immunization card, if you already have one                                                                           |
 
-> First time? The health worker will **issue an ECCD card** and guide you on next-dose return dates.
+### Steps
 
----
-
-## How to Avail (Quick Steps)
-
-1. **Go to your Barangay Health Center** during clinic hours (or the posted EPI day for vaccines).
-2. **Register/Update your record:** Prenatal record for mothers, **ECCD card** for children (issued if first time).
-3. **Receive service:** Prenatal assessment, counseling (and TT vaccine/supplements per program), or child vaccination per EPI schedule.
-4. **Book your return date** for follow-ups and next vaccine doses as advised by the health staff.
+1. Go to the Health Office (or your Barangay Health Center) and register your child. First-time registrants get an immunization card; card holders hand in their card.
+2. Wait for your child's name to be called by the immunization team.
+3. The midwife gives post-immunization instructions and the date of the next vaccine. Make sure the immunization card is given back to you.
 
 ---
 
-## Notes & Extras
+## Prenatal care and birthing
 
-- **Medical consultations** at health centers are **free** (Mon–Fri, 8:00 AM–5:00 PM; center schedules apply). Useful if you need a doctor’s assessment alongside prenatal care.
-- The CHO and health centers also run **mother’s classes** and promote **facility-based delivery**; ask your midwife for schedules.
+|                   |                                                                                                                                                                |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Who can avail** | Pregnant women                                                                                                                                                 |
+| **When**          | Prenatal visits: Monday to Friday, 8:00 AM to 5:00 PM. Prenatal care day is every **Wednesday** in all health facilities. Midwives are on call for deliveries. |
+| **Bring**         | Nothing required for your first visit                                                                                                                          |
+
+### What to expect
+
+1. Go to the Health Office. The midwife records your vital signs, weight, the baby's heartbeat and position, and gives you a **Home-Based Maternity Record** to keep.
+2. From the second trimester, you come back for monthly check-ups and **tetanus toxoid** shots (2nd dose 3 days after the 1st; 3rd dose 6 months after the 2nd).
+3. You attend a health education session on the dangers of pregnancy and the importance of immunization.
+4. Normal deliveries are handled at home or at the birthing center by midwives, with home visits for mother and baby afterwards.
+
+The charter lists a fee of **PHP 2,400 for Camaligan residents** and **PHP 8,000 for non-residents** for this service. Ask the Health Office exactly what it covers.
+
+**Contact:** Municipal Health Office, [0929 378 1982](tel:+639293781982)
 
 ---
 
-**References**
-
-- [Municipality of Camaligan Government – Services](https://lapulapucity.gov.ph)
-- [Department of Health – Expanded Program on Immunization](https://doh.gov.ph)
+_Source: Municipality of Camaligan, [Citizen's Charter 2019 (1st Edition)](https://camaligan.gov.ph/citizen-charter/), pages 105–107. Fees and steps may have changed since 2019, so please confirm with the office before you go._

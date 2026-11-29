@@ -2,18 +2,22 @@
 # This file contains all the pages/services available under the Social Welfare category
 
 pages:
-  - name: 'Apply for senior citizen, solo parent, or PWD assistance'
-    slug: 'apply-for-senior-citizen-solo-parent-or-pwd-assistance'
-    description: 'Information about applying for assistance programs for senior citizens, solo parents, and persons with disabilities.'
-    
-  - name: 'Receive relief goods or cash aid during disasters'
-    slug: 'receive-relief-goods-or-cash-aid-during-disasters'
-    description: 'How to access relief goods and cash assistance during natural disasters and emergencies.'
-    
-  - name: 'Join livelihood or skills training programs'
-    slug: 'join-livelihood-or-skills-training-programs'
-    description: 'Participate in livelihood and skills training programs offered by your local government.'
-    
-  - name: 'Get family and community welfare support'
-    slug: 'get-family-and-community-welfare-support'
-    description: 'Access family and community welfare support services from your local government.'
+  - name: 'Get emergency financial assistance (AICS)'
+    slug: 'get-emergency-financial-assistance-aics'
+    description: 'Free burial, medical, food and transportation assistance for residents in crisis.'
+
+  - name: 'Get a certificate of indigency'
+    slug: 'get-a-certificate-of-indigency'
+    description: 'Needed by the Public Attorney’s Office (PAO) for free legal help.'
+
+# Hidden until there is verified content for Camaligan. The pages that
+# came with the starter template described another LGU or did not exist.
+# Uncomment an entry once its .md page has real Camaligan content.
+#  - name: "Apply for senior citizen, solo parent, or PWD assistance"
+#    slug: "apply-for-senior-citizen-solo-parent-or-pwd-assistance"
+#  - name: "Receive relief goods or cash aid during disasters"
+#    slug: "receive-relief-goods-or-cash-aid-during-disasters"
+#  - name: "Join livelihood or skills training programs"
+#    slug: "join-livelihood-or-skills-training-programs"
+#  - name: "Get family and community welfare support"
+#    slug: "get-family-and-community-welfare-support"

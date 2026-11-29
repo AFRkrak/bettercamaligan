@@ -63,6 +63,9 @@ export default function CategoryPage({
                 {index.description && <Text>{index.description}</Text>}
               </div>
             )}
+            {index.pages.length === 0 && (
+              <Notice description="Information for this section is being prepared. We only publish details we can confirm from official Camaligan sources." />
+            )}
             <PageList
               pages={index.pages}
               layout={index.layout}
