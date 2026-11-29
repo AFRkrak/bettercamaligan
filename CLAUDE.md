@@ -92,6 +92,7 @@ Community-run portal for the **Municipality of Camaligan, Camarines Sur** (Bicol
 
 - **Live:** https://bettercamaligan.vercel.app (Vercel Hobby, auto-deploys `main`). Owner: `@AFRkrak`.
 - **Workflow:** one branch per change, then a pull request that the owner reviews and merges. Don't push to `main` directly.
+- **Credit:** the owner wants to do the work themselves, with Claude coaching (research, drafts, explanations). If Claude commits, the author is the owner (`AFRkrak`), branch names have no `claude/` prefix, and the commit and PR say `Assisted-by: Claude` instead of "Generated with Claude Code" or `Co-Authored-By` lines.
 - **BetterLGU Directory:** registration is pending at jmacj/better-lgu-directory#521 (🟡 Work in Progress). Change the row to 🟢 Active once the content is complete.
 
 ### Content rules
@@ -108,7 +109,7 @@ Community-run portal for the **Municipality of Camaligan, Camarines Sur** (Bicol
 | Officials 2022–2025         | DILG Region V List of Local Officials 2022–2025                                                                                                                         |
 | Hotlines, email, Facebook   | camaligan.gov.ph/contact-us (blocks automated fetching; the owner supplied a screenshot on 2026-11-29)                                                                  |
 | Services, fees and steps    | LGU Camaligan Citizen's Charter **2019** (1st edition), camaligan.gov.ph/citizen-charter. PDF page = charter page + 1. Pages must say fees may have changed since 2019. |
-| Barangays, area, population | PhilAtlas: 13 barangays, 4.68 km², 25,036 people (2020 census). The 2024 census figure is unverified.                                                                   |
+| Barangays, area, population | PhilAtlas (philatlas.com/luzon/r05/camarines-sur/camaligan.html): 13 barangays, 4.68 km², 25,036 people (2020 census), ZIP 4401. The 2024 census figure is unverified.  |
 
 ### History to know
 
@@ -123,11 +124,14 @@ Community-run portal for the **Municipality of Camaligan, Camarines Sur** (Bicol
 - PR #3: emergency hotlines page (`/services/disaster-preparedness/emergency-hotlines`)
 - PR #4: 11 service pages from the Citizen's Charter; new "Certificates, Clearances and Taxes" section
 - PR #5: Lapu-Lapu examples removed from the developer docs
+- PR #6: these project status notes
+- PR #7: closed; the owner redid it as PR #8
+- PR #8: new Government section "About Camaligan" (`content/government/about-camaligan/`) with a Municipal profile page and a Barangays page (13 barangays, 2020 and 2015 populations)
 
 ### To do
 
 1. More Citizen's Charter services: agriculture (seeds and fertilizer, veterinary, fingerlings), building and occupancy permits, zoning clearances, marriage application, senior/PWD/solo parent IDs.
-2. Barangays and municipal profile page (data above is verified; needs a page or section).
+2. Barangay officials (Punong Barangay, kagawad, SK chair) for the Barangays page, from an official source such as a DILG list. Also the 2024 census population once confirmed.
 3. Ex officio Sangguniang Bayan members (Liga ng mga Barangay and SK Federation presidents), not yet published anywhere checked.
 4. Performance: the main JS bundle is about 1.27 MB (357 KB gzip); code-split it.
 5. Template leftovers to review: the News, Guides, Reports, Public Consultations and Transparency government categories, and the Department of Education/Health/Transportation entries in `src/data/government.yaml`.

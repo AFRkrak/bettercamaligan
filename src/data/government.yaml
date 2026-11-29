@@ -3,6 +3,15 @@
 # Non-technical users can easily edit this file to add, remove, or modify local government activity
 
 categories:
+  - category: 'About Camaligan'
+    slug: 'about-camaligan'
+    description: 'Basic facts about Camaligan: its 13 barangays, land area and population.'
+    icon: 'MapPin'
+    subcategories:
+      - name: 'Municipal profile'
+        slug: 'municipal-profile'
+      - name: 'Barangays'
+        slug: 'barangays'
   - category: 'Departments'
     slug: 'departments'
     description: 'Explore local government departments, agencies, and offices with their mandates, services, and contact details.'
